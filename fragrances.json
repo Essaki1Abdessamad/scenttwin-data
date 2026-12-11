@@ -1,0 +1,7583 @@
+{
+ "_note": "Seed data. Prices are approximate US retail for the listed size. Similarity is our editorial estimate (0-100). Every pair marked confidence=medium must be checked before release.",
+ "fragrances": [
+  {
+   "id": "creed-aventus",
+   "name": "Aventus",
+   "house": "Creed",
+   "year": 2010,
+   "gender": "men",
+   "family": "Fruity Chypre",
+   "top": [
+    "Pineapple",
+    "Bergamot",
+    "Blackcurrant",
+    "Apple"
+   ],
+   "heart": [
+    "Birch",
+    "Patchouli",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Musk",
+    "Oakmoss",
+    "Ambergris",
+    "Vanilla"
+   ],
+   "price": 495,
+   "ml": 100,
+   "palette": [
+    "#1C1C1E",
+    "#3A3A3C"
+   ],
+   "bottle": 0,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "armaf-cdnim",
+     "similarity": 86,
+     "verdict": "The famous one. Smokier opening, very close after an hour.",
+     "confidence": "high"
+    },
+    {
+     "id": "afnan-supremacy-noi",
+     "similarity": 80,
+     "verdict": "Fruitier and sweeter, strong performance.",
+     "confidence": "high"
+    },
+    {
+     "id": "dossier-musky-oakmoss",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alharamain-laventure",
+     "similarity": 77,
+     "verdict": "Brighter lemon opening, lighter dry down.",
+     "confidence": "high"
+    },
+    {
+     "id": "montblanc-explorer",
+     "similarity": 72,
+     "verdict": "A designer alternative: woodier, less fruity, easy to find.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Creed & Erwin Creed",
+   "about": "A smoky pineapple and birch scent that became the most copied men's fragrance of the last decade. Confident, fruity and hard to forget.",
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "summer",
+    "office",
+    "compliments",
+    "bold"
+   ]
+  },
+  {
+   "id": "mfk-br540",
+   "name": "Baccarat Rouge 540",
+   "house": "Maison Francis Kurkdjian",
+   "year": 2015,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Saffron",
+    "Jasmine"
+   ],
+   "heart": [
+    "Amberwood",
+    "Ambergris"
+   ],
+   "base": [
+    "Fir Resin",
+    "Cedar"
+   ],
+   "price": 325,
+   "ml": 70,
+   "palette": [
+    "#B3261E",
+    "#F2B8B5"
+   ],
+   "bottle": 1,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "armaf-untold",
+     "similarity": 87,
+     "verdict": "Very close, a touch sweeter and louder.",
+     "confidence": "high"
+    },
+    {
+     "id": "alharamain-aor",
+     "similarity": 85,
+     "verdict": "Rich and dense, great longevity.",
+     "confidence": "high"
+    },
+    {
+     "id": "zara-red-temptation",
+     "similarity": 78,
+     "verdict": "Lighter and softer, unbeatable price.",
+     "confidence": "high"
+    },
+    {
+     "id": "alhambra-baroque-rouge",
+     "similarity": 82,
+     "verdict": "Bright saffron-amber glow, very close on skin.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-ambery-saffron",
+     "similarity": 80,
+     "verdict": "Faithful airy version, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Francis Kurkdjian",
+   "about": "An airy blend of saffron, jasmine and amberwood with a sweet, almost burnt-sugar glow. Instantly recognisable and famous for its trail.",
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "compliments",
+    "bold",
+    "sweet"
+   ]
+  },
+  {
+   "id": "kilian-angels-share",
+   "name": "Angels' Share",
+   "house": "Kilian",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Cognac"
+   ],
+   "heart": [
+    "Cinnamon",
+    "Tonka Bean",
+    "Oak"
+   ],
+   "base": [
+    "Praline",
+    "Vanilla",
+    "Sandalwood"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#7A3E14",
+    "#E0A458"
+   ],
+   "bottle": 2,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "lattafa-khamrah",
+     "similarity": 85,
+     "verdict": "Boozy, date-sweet twin with more spice.",
+     "confidence": "high"
+    },
+    {
+     "id": "alt-amber-angel",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alhambra-kismet-angel",
+     "similarity": 78,
+     "verdict": "Cognac and praline, a bit sweeter and lighter.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Benoist Lapouza",
+   "about": "Warm cognac, cinnamon and praline, like a dessert served in an oak cellar. Cosy, boozy and made for cold evenings.",
+   "cap": "gold",
+   "tags": [
+    "winter",
+    "fall",
+    "sweet",
+    "cozy",
+    "date"
+   ]
+  },
+  {
+   "id": "tf-tobacco-vanille",
+   "name": "Tobacco Vanille",
+   "house": "Tom Ford",
+   "year": 2007,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Tobacco Leaf",
+    "Spices"
+   ],
+   "heart": [
+    "Vanilla",
+    "Cacao",
+    "Tonka Bean"
+   ],
+   "base": [
+    "Dried Fruits",
+    "Woody Notes"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#4E342E",
+    "#C8A27A"
+   ],
+   "bottle": 1,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "alt-nicotianna",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alhambra-tobacco-touch",
+     "similarity": 80,
+     "verdict": "Same honeyed tobacco, slightly thinner.",
+     "confidence": "medium"
+    },
+    {
+     "id": "zara-rich-warm-addictive",
+     "similarity": 76,
+     "verdict": "Sweeter vanilla, softer projection.",
+     "confidence": "high"
+    }
+   ],
+   "perfumer": "Olivier Gillotin",
+   "about": "Rich tobacco leaf wrapped in vanilla, cacao and dried fruit. A dense, luxurious classic for autumn and winter.",
+   "cap": "gold",
+   "tags": [
+    "winter",
+    "fall",
+    "cozy",
+    "sweet",
+    "bold"
+   ]
+  },
+  {
+   "id": "lelabo-santal33",
+   "name": "Santal 33",
+   "house": "Le Labo",
+   "year": 2011,
+   "gender": "unisex",
+   "family": "Woody",
+   "top": [
+    "Cardamom",
+    "Violet"
+   ],
+   "heart": [
+    "Iris",
+    "Ambrox"
+   ],
+   "base": [
+    "Sandalwood",
+    "Cedar",
+    "Leather"
+   ],
+   "price": 230,
+   "ml": 50,
+   "palette": [
+    "#D7C4A3",
+    "#8D7B5E"
+   ],
+   "bottle": 0,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "dossier-woody-sandalwood",
+     "similarity": 82,
+     "verdict": "Creamy and close, a little less leather.",
+     "confidence": "high"
+    },
+    {
+     "id": "alt-simply-santal",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Frank Voelkl",
+   "about": "Creamy sandalwood with cardamom, violet and a touch of leather. The scent that defined a whole era of modern niche perfume.",
+   "cap": "black",
+   "tags": [
+    "fall",
+    "spring",
+    "office",
+    "cozy"
+   ]
+  },
+  {
+   "id": "jpg-ultra-male",
+   "name": "Ultra Male",
+   "house": "Jean Paul Gaultier",
+   "year": 2015,
+   "gender": "men",
+   "family": "Amber Fougère",
+   "top": [
+    "Pear",
+    "Lavender",
+    "Mint",
+    "Bergamot"
+   ],
+   "heart": [
+    "Cinnamon",
+    "Clary Sage"
+   ],
+   "base": [
+    "Black Vanilla",
+    "Amber",
+    "Woody Notes"
+   ],
+   "price": 130,
+   "ml": 125,
+   "palette": [
+    "#0D1B2A",
+    "#415A77"
+   ],
+   "bottle": 10,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "afnan-9pm",
+     "similarity": 85,
+     "verdict": "Sweet pear and vanilla, a clubbing favourite.",
+     "confidence": "high"
+    },
+    {
+     "id": "armaf-odyssey-mandarin-sky",
+     "similarity": 70,
+     "verdict": "Same sweet family, more orange and caramel.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Quentin Bisch & Natalie Gracia-Cetto",
+   "about": "A sweeter, darker version of the famous sailor scent, with juicy pear and black vanilla. Built for nights out.",
+   "cap": "silver",
+   "tags": [
+    "winter",
+    "fall",
+    "date",
+    "sweet",
+    "bold",
+    "compliments"
+   ]
+  },
+  {
+   "id": "jpg-le-male",
+   "name": "Le Male",
+   "house": "Jean Paul Gaultier",
+   "year": 1995,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Lavender",
+    "Mint",
+    "Cardamom",
+    "Bergamot"
+   ],
+   "heart": [
+    "Cinnamon",
+    "Orange Blossom",
+    "Cumin"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean",
+    "Sandalwood",
+    "Amber"
+   ],
+   "price": 120,
+   "ml": 125,
+   "palette": [
+    "#1F4E79",
+    "#9CC3E6"
+   ],
+   "bottle": 10,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "afnan-9pm",
+     "similarity": 66,
+     "verdict": "Sweeter, fruitier take on the same lavender-vanilla idea.",
+     "confidence": "medium"
+    },
+    {
+     "id": "armaf-odyssey-mandarin-sky",
+     "similarity": 58,
+     "verdict": "Shares the warm vanilla base, more citrus.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Francis Kurkdjian",
+   "about": "Lavender, mint and vanilla in the iconic sailor-torso style. Clean, sweet and still a best-seller decades after launch.",
+   "cap": "silver",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "sweet",
+    "compliments"
+   ]
+  },
+  {
+   "id": "dior-sauvage-elixir",
+   "name": "Sauvage Elixir",
+   "house": "Dior",
+   "year": 2021,
+   "gender": "men",
+   "family": "Amber Spicy",
+   "top": [
+    "Cinnamon",
+    "Nutmeg",
+    "Cardamom",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Lavender"
+   ],
+   "base": [
+    "Licorice",
+    "Sandalwood",
+    "Amber",
+    "Patchouli"
+   ],
+   "price": 185,
+   "ml": 60,
+   "palette": [
+    "#0B0B0F",
+    "#2E4A7D"
+   ],
+   "bottle": 1,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "lattafa-asad",
+     "similarity": 82,
+     "verdict": "Spicy, dark and close at a fraction of the price.",
+     "confidence": "high"
+    },
+    {
+     "id": "alt-farouche-elixir",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "François Demachy",
+   "about": "A concentrated, spicy take on Sauvage with cinnamon, lavender and licorice. Deep, intense and very long lasting.",
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "bold",
+    "date"
+   ]
+  },
+  {
+   "id": "creed-smw",
+   "name": "Silver Mountain Water",
+   "house": "Creed",
+   "year": 1995,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Green Tea",
+    "Blackcurrant"
+   ],
+   "base": [
+    "Musk",
+    "Petitgrain",
+    "Sandalwood"
+   ],
+   "price": 455,
+   "ml": 100,
+   "palette": [
+    "#C9D6DF",
+    "#52616B"
+   ],
+   "bottle": 0,
+   "dupes": [
+    {
+     "id": "alt-platinum-water",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "armaf-cdn-milestone",
+     "similarity": 80,
+     "verdict": "Fresh tea and blackcurrant, lasts longer.",
+     "confidence": "high"
+    },
+    {
+     "id": "armaf-club-de-nuit-sillage",
+     "similarity": 78,
+     "verdict": "A popular clone. Close on first spray, drifts a little in the dry down.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Creed",
+   "about": "Crisp bergamot, green tea and blackcurrant inspired by snowy Alpine streams. Fresh, bright and elegant.",
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ]
+  },
+  {
+   "id": "creed-git",
+   "name": "Green Irish Tweed",
+   "house": "Creed",
+   "year": 1985,
+   "gender": "men",
+   "family": "Aromatic Green",
+   "top": [
+    "Lemon Verbena",
+    "Peppermint"
+   ],
+   "heart": [
+    "Violet Leaf",
+    "Iris"
+   ],
+   "base": [
+    "Ambergris",
+    "Sandalwood"
+   ],
+   "price": 455,
+   "ml": 100,
+   "palette": [
+    "#2D6A4F",
+    "#95D5B2"
+   ],
+   "bottle": 0,
+   "dupes": [
+    {
+     "id": "alt-mohair",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "armaf-tres-nuit",
+     "similarity": 80,
+     "verdict": "Clean violet-leaf freshness, very wearable.",
+     "confidence": "high"
+    },
+    {
+     "id": "montblanc-legend",
+     "similarity": 70,
+     "verdict": "A designer alternative: same fresh mood, its own character.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Creed & Pierre Bourdon",
+   "about": "Verbena, violet leaf and ambergris in a clean, green classic. The blueprint for many modern fresh fougères.",
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "summer",
+    "fresh",
+    "office"
+   ]
+  },
+  {
+   "id": "ysl-y-edp",
+   "name": "Y Eau de Parfum",
+   "house": "Yves Saint Laurent",
+   "year": 2018,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Apple",
+    "Ginger",
+    "Bergamot"
+   ],
+   "heart": [
+    "Sage",
+    "Juniper",
+    "Geranium"
+   ],
+   "base": [
+    "Amberwood",
+    "Tonka Bean",
+    "Cedar",
+    "Vetiver"
+   ],
+   "price": 150,
+   "ml": 100,
+   "palette": [
+    "#111827",
+    "#6B7280"
+   ],
+   "bottle": 7,
+   "dupes": [
+    {
+     "id": "lattafa-fakhar-black",
+     "similarity": 72,
+     "verdict": "Same apple-sage freshness, simpler dry down.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Dominique Ropion",
+   "about": "Crisp apple and ginger over sage and amberwood. A modern, versatile blue scent that works almost anywhere.",
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "fall",
+    "office",
+    "compliments"
+   ]
+  },
+  {
+   "id": "chanel-bdc-edp",
+   "name": "Bleu de Chanel EDP",
+   "house": "Chanel",
+   "year": 2014,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Mint",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Ginger",
+    "Nutmeg",
+    "Jasmine"
+   ],
+   "base": [
+    "Incense",
+    "Cedar",
+    "Sandalwood",
+    "Labdanum"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#0A2342",
+    "#2C5784"
+   ],
+   "bottle": 6,
+   "dupes": [
+    {
+     "id": "alt-bleau",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-citrus-ginger",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    },
+    {
+     "id": "armaf-cdn-iconic",
+     "similarity": 75,
+     "verdict": "Citrus-incense blue scent, louder and longer.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jacques Polge",
+   "about": "Citrus, incense and smooth woods in a polished, grown-up blue fragrance. Safe for the office, refined at night.",
+   "cap": "black",
+   "tags": [
+    "spring",
+    "fall",
+    "office",
+    "compliments"
+   ]
+  },
+  {
+   "id": "tf-ombre-leather",
+   "name": "Ombré Leather",
+   "house": "Tom Ford",
+   "year": 2018,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Cardamom"
+   ],
+   "heart": [
+    "Leather",
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Amber",
+    "Moss",
+    "Patchouli"
+   ],
+   "price": 175,
+   "ml": 100,
+   "palette": [
+    "#2B1B17",
+    "#8B5E3C"
+   ],
+   "bottle": 1,
+   "dupes": [
+    {
+     "id": "zara-vibrant-leather",
+     "similarity": 72,
+     "verdict": "Soft suede leather, lighter and cheaper.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alhambra-jean-lowe-ombre",
+     "similarity": 82,
+     "verdict": "Soft leather and cardamom, a very close match.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Sonia Constant",
+   "about": "Soft leather with cardamom and jasmine, evoking open desert roads. Smooth, warm and easy to wear.",
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "bold",
+    "date"
+   ]
+  },
+  {
+   "id": "pdm-delina",
+   "name": "Delina",
+   "house": "Parfums de Marly",
+   "year": 2017,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Lychee",
+    "Rhubarb",
+    "Bergamot",
+    "Nutmeg"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Peony"
+   ],
+   "base": [
+    "Vanilla",
+    "Cashmeran",
+    "Musk",
+    "Incense"
+   ],
+   "price": 335,
+   "ml": 75,
+   "palette": [
+    "#F4ACB7",
+    "#FFE5EC"
+   ],
+   "bottle": 3,
+   "trending": true,
+   "dupes": [
+    {
+     "id": "alt-duchess",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alhambra-delilah",
+     "similarity": 80,
+     "verdict": "Pink lychee-rose twin with a softer finish.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Quentin Bisch",
+   "about": "Turkish rose with lychee and rhubarb on a vanilla-musk base. Pink, fresh and joyful.",
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "date",
+    "compliments",
+    "sweet"
+   ]
+  },
+  {
+   "id": "initio-ofg",
+   "name": "Oud for Greatness",
+   "house": "Initio",
+   "year": 2018,
+   "gender": "unisex",
+   "family": "Woody Oud",
+   "top": [
+    "Saffron",
+    "Nutmeg",
+    "Lavender"
+   ],
+   "heart": [
+    "Agarwood"
+   ],
+   "base": [
+    "Patchouli",
+    "Musk"
+   ],
+   "price": 345,
+   "ml": 90,
+   "palette": [
+    "#3E2723",
+    "#A1887F"
+   ],
+   "bottle": 2,
+   "dupes": [
+    {
+     "id": "lattafa-oud-for-glory",
+     "similarity": 82,
+     "verdict": "Saffron-oud powerhouse, close and long-lasting.",
+     "confidence": "high"
+    }
+   ],
+   "about": "Saffron and nutmeg over a dark agarwood heart. A bold, long-lasting oud that fills a room.",
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "bold",
+    "date"
+   ]
+  },
+  {
+   "id": "armaf-cdnim",
+   "name": "Club de Nuit Intense Man",
+   "house": "Armaf",
+   "year": 2015,
+   "gender": "men",
+   "family": "Fruity Chypre",
+   "top": [
+    "Lemon",
+    "Pineapple",
+    "Blackcurrant",
+    "Apple"
+   ],
+   "heart": [
+    "Birch",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Musk",
+    "Ambergris",
+    "Patchouli",
+    "Vanilla"
+   ],
+   "price": 40,
+   "ml": 105,
+   "palette": [
+    "#121212",
+    "#5A5A5A"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "afnan-supremacy-noi",
+   "name": "Supremacy Not Only Intense",
+   "house": "Afnan",
+   "year": 2017,
+   "gender": "men",
+   "family": "Fruity Chypre",
+   "top": [
+    "Blackcurrant",
+    "Bergamot",
+    "Apple"
+   ],
+   "heart": [
+    "Birch",
+    "Patchouli",
+    "Rose"
+   ],
+   "base": [
+    "Musk",
+    "Oakmoss",
+    "Ambergris"
+   ],
+   "price": 40,
+   "ml": 100,
+   "palette": [
+    "#1B1B1B",
+    "#B08D57"
+   ],
+   "bottle": 1,
+   "dupe": true
+  },
+  {
+   "id": "alharamain-laventure",
+   "name": "L'Aventure",
+   "house": "Al Haramain",
+   "year": 2012,
+   "gender": "men",
+   "family": "Citrus Woody",
+   "top": [
+    "Lemon",
+    "Bergamot",
+    "Elemi"
+   ],
+   "heart": [
+    "Patchouli",
+    "Jasmine"
+   ],
+   "base": [
+    "Musk",
+    "Amber",
+    "Vetiver"
+   ],
+   "price": 35,
+   "ml": 100,
+   "palette": [
+    "#2F3E46",
+    "#84A98C"
+   ],
+   "bottle": 4,
+   "dupe": true
+  },
+  {
+   "id": "armaf-untold",
+   "name": "Club de Nuit Untold",
+   "house": "Armaf",
+   "year": 2022,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Saffron",
+    "Jasmine"
+   ],
+   "heart": [
+    "Amberwood",
+    "Ambergris"
+   ],
+   "base": [
+    "Fir Resin",
+    "Cedar"
+   ],
+   "price": 40,
+   "ml": 105,
+   "palette": [
+    "#9B2226",
+    "#E9C46A"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "alharamain-aor",
+   "name": "Amber Oud Rouge Edition",
+   "house": "Al Haramain",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Saffron",
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Jasmine",
+    "Amberwood"
+   ],
+   "base": [
+    "Ambergris",
+    "Cedar",
+    "Musk"
+   ],
+   "price": 60,
+   "ml": 60,
+   "palette": [
+    "#7F1D1D",
+    "#F59E0B"
+   ],
+   "bottle": 2,
+   "dupe": true
+  },
+  {
+   "id": "zara-red-temptation",
+   "name": "Red Temptation",
+   "house": "Zara",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Saffron"
+   ],
+   "heart": [
+    "Jasmine",
+    "Amber"
+   ],
+   "base": [
+    "Cedar",
+    "Musk"
+   ],
+   "price": 36,
+   "ml": 80,
+   "palette": [
+    "#C1121F",
+    "#FDF0D5"
+   ],
+   "bottle": 4,
+   "dupe": true
+  },
+  {
+   "id": "lattafa-khamrah",
+   "name": "Khamrah",
+   "house": "Lattafa",
+   "year": 2022,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Cinnamon",
+    "Nutmeg",
+    "Bergamot"
+   ],
+   "heart": [
+    "Dates",
+    "Praline",
+    "Tuberose"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean",
+    "Benzoin",
+    "Myrrh"
+   ],
+   "price": 35,
+   "ml": 100,
+   "palette": [
+    "#6F1D1B",
+    "#BB9457"
+   ],
+   "bottle": 2,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-tobacco-touch",
+   "name": "Tobacco Touch",
+   "house": "Maison Alhambra",
+   "year": 2021,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Tobacco Leaf",
+    "Spices"
+   ],
+   "heart": [
+    "Vanilla",
+    "Tonka Bean",
+    "Cacao"
+   ],
+   "base": [
+    "Dried Fruits",
+    "Woody Notes"
+   ],
+   "price": 25,
+   "ml": 80,
+   "palette": [
+    "#5D4037",
+    "#D7B48A"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "zara-rich-warm-addictive",
+   "name": "Rich Warm Addictive",
+   "house": "Zara",
+   "year": 2021,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Tobacco",
+    "Spices"
+   ],
+   "heart": [
+    "Vanilla",
+    "Tonka Bean"
+   ],
+   "base": [
+    "Woody Notes"
+   ],
+   "price": 30,
+   "ml": 100,
+   "palette": [
+    "#3E2C23",
+    "#E6CCB2"
+   ],
+   "bottle": 4,
+   "dupe": true
+  },
+  {
+   "id": "dossier-woody-sandalwood",
+   "name": "Woody Sandalwood",
+   "house": "Dossier",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Woody",
+   "top": [
+    "Cardamom",
+    "Violet"
+   ],
+   "heart": [
+    "Iris",
+    "Papyrus"
+   ],
+   "base": [
+    "Sandalwood",
+    "Cedar",
+    "Leather"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#E3D5B8",
+    "#A68A64"
+   ],
+   "bottle": 0,
+   "dupe": true
+  },
+  {
+   "id": "afnan-9pm",
+   "name": "9pm",
+   "house": "Afnan",
+   "year": 2020,
+   "gender": "men",
+   "family": "Amber Vanilla",
+   "top": [
+    "Apple",
+    "Cinnamon",
+    "Lavender",
+    "Bergamot"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Lily of the Valley"
+   ],
+   "base": [
+    "Vanilla",
+    "Tonka Bean",
+    "Amber",
+    "Patchouli"
+   ],
+   "price": 35,
+   "ml": 100,
+   "palette": [
+    "#14213D",
+    "#FCA311"
+   ],
+   "bottle": 1,
+   "dupe": true
+  },
+  {
+   "id": "armaf-odyssey-mandarin-sky",
+   "name": "Odyssey Mandarin Sky",
+   "house": "Armaf",
+   "year": 2022,
+   "gender": "men",
+   "family": "Amber Fougère",
+   "top": [
+    "Mandarin",
+    "Orange"
+   ],
+   "heart": [
+    "Caramel",
+    "Lavender"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Vanilla",
+    "Woody Notes"
+   ],
+   "price": 35,
+   "ml": 100,
+   "palette": [
+    "#FB8500",
+    "#023047"
+   ],
+   "bottle": 5,
+   "dupe": true
+  },
+  {
+   "id": "lattafa-asad",
+   "name": "Asad",
+   "house": "Lattafa",
+   "year": 2021,
+   "gender": "men",
+   "family": "Amber Spicy",
+   "top": [
+    "Black Pepper",
+    "Pineapple",
+    "Tobacco"
+   ],
+   "heart": [
+    "Coffee",
+    "Patchouli",
+    "Iris"
+   ],
+   "base": [
+    "Amber",
+    "Vanilla",
+    "Dry Wood",
+    "Labdanum"
+   ],
+   "price": 30,
+   "ml": 100,
+   "palette": [
+    "#0F0F0F",
+    "#C9A227"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "armaf-cdn-milestone",
+   "name": "Club de Nuit Milestone",
+   "house": "Armaf",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Blackcurrant"
+   ],
+   "heart": [
+    "Green Tea",
+    "Violet"
+   ],
+   "base": [
+    "Musk",
+    "Sandalwood",
+    "Ambergris"
+   ],
+   "price": 40,
+   "ml": 105,
+   "palette": [
+    "#D9E2EC",
+    "#627D98"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "armaf-tres-nuit",
+   "name": "Tres Nuit",
+   "house": "Armaf",
+   "year": 2014,
+   "gender": "men",
+   "family": "Aromatic Green",
+   "top": [
+    "Lemon",
+    "Violet Leaf"
+   ],
+   "heart": [
+    "Iris",
+    "Lily of the Valley"
+   ],
+   "base": [
+    "Ambergris",
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 30,
+   "ml": 100,
+   "palette": [
+    "#40916C",
+    "#D8F3DC"
+   ],
+   "bottle": 4,
+   "dupe": true
+  },
+  {
+   "id": "lattafa-fakhar-black",
+   "name": "Fakhar Black",
+   "house": "Lattafa",
+   "year": 2022,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Apple",
+    "Ginger",
+    "Bergamot"
+   ],
+   "heart": [
+    "Sage",
+    "Lavender"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Amberwood",
+    "Vetiver"
+   ],
+   "price": 30,
+   "ml": 100,
+   "palette": [
+    "#1A1A1A",
+    "#9CA3AF"
+   ],
+   "bottle": 1,
+   "dupe": true
+  },
+  {
+   "id": "armaf-cdn-iconic",
+   "name": "Club de Nuit Iconic",
+   "house": "Armaf",
+   "year": 2021,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Mint"
+   ],
+   "heart": [
+    "Ginger",
+    "Jasmine"
+   ],
+   "base": [
+    "Incense",
+    "Cedar",
+    "Sandalwood"
+   ],
+   "price": 40,
+   "ml": 105,
+   "palette": [
+    "#003566",
+    "#FFC300"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "zara-vibrant-leather",
+   "name": "Vibrant Leather",
+   "house": "Zara",
+   "year": 2019,
+   "gender": "men",
+   "family": "Leather",
+   "top": [
+    "Cardamom",
+    "Bergamot"
+   ],
+   "heart": [
+    "Leather",
+    "Jasmine"
+   ],
+   "base": [
+    "Amber",
+    "Patchouli"
+   ],
+   "price": 26,
+   "ml": 100,
+   "palette": [
+    "#3D2B1F",
+    "#B08968"
+   ],
+   "bottle": 4,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-delilah",
+   "name": "Delilah",
+   "house": "Maison Alhambra",
+   "year": 2021,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Lychee",
+    "Rhubarb",
+    "Bergamot"
+   ],
+   "heart": [
+    "Rose",
+    "Peony"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Cashmeran"
+   ],
+   "price": 28,
+   "ml": 100,
+   "palette": [
+    "#FFAFCC",
+    "#FFF0F5"
+   ],
+   "bottle": 2,
+   "dupe": true
+  },
+  {
+   "id": "lattafa-oud-for-glory",
+   "name": "Bade'e Al Oud Oud for Glory",
+   "house": "Lattafa",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Woody Oud",
+   "top": [
+    "Saffron",
+    "Nutmeg",
+    "Lavender"
+   ],
+   "heart": [
+    "Agarwood",
+    "Patchouli"
+   ],
+   "base": [
+    "Oud",
+    "Musk"
+   ],
+   "price": 30,
+   "ml": 100,
+   "palette": [
+    "#2C1810",
+    "#C08552"
+   ],
+   "bottle": 2,
+   "dupe": true
+  },
+  {
+   "id": "tf-tuscan-leather",
+   "name": "Tuscan Leather",
+   "house": "Tom Ford",
+   "year": 2007,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Raspberry",
+    "Saffron",
+    "Thyme"
+   ],
+   "heart": [
+    "Olibanum",
+    "Jasmine"
+   ],
+   "base": [
+    "Leather",
+    "Suede",
+    "Amber",
+    "Woody Notes"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#4A2318",
+    "#B5651D"
+   ],
+   "bottle": 1,
+   "about": "Raw leather and saffron sweetened with raspberry. Loud, luxurious and unmistakable.",
+   "dupes": [
+    {
+     "id": "alhambra-toscano-leather",
+     "similarity": 80,
+     "verdict": "Same raspberry-leather punch, a little less depth.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alt-brick",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "bold"
+   ]
+  },
+  {
+   "id": "tf-oud-wood",
+   "name": "Oud Wood",
+   "house": "Tom Ford",
+   "year": 2007,
+   "gender": "unisex",
+   "family": "Woody Oud",
+   "top": [
+    "Rosewood",
+    "Cardamom",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Oud",
+    "Sandalwood",
+    "Vetiver"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Vanilla",
+    "Amber"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#3B2A1E",
+    "#A47551"
+   ],
+   "bottle": 1,
+   "perfumer": "Richard Herpin",
+   "about": "A smooth, approachable oud with cardamom and sandalwood. The perfect introduction to oud.",
+   "dupes": [
+    {
+     "id": "alt-agar-gold",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-woody-oud",
+     "similarity": 72,
+     "verdict": "Soft spicy oud, lighter and less refined.",
+     "confidence": "medium"
+    }
+   ],
+   "cap": "wood",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy",
+    "office"
+   ]
+  },
+  {
+   "id": "xerjoff-erba-pura",
+   "name": "Erba Pura",
+   "house": "Xerjoff",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Amber Fruity",
+   "top": [
+    "Orange",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Fruity Notes"
+   ],
+   "base": [
+    "White Musk",
+    "Vanilla",
+    "Amber"
+   ],
+   "price": 295,
+   "ml": 100,
+   "palette": [
+    "#F4A261",
+    "#FFE8A3"
+   ],
+   "bottle": 1,
+   "trending": true,
+   "about": "A burst of juicy citrus and fruit over a sweet musky base. Bright, loud and full of compliments.",
+   "dupes": [
+    {
+     "id": "alhambra-philos-pura",
+     "similarity": 80,
+     "verdict": "Juicy fruit-musk twin, slightly sweeter.",
+     "confidence": "medium"
+    },
+    {
+     "id": "al-haramain-amber-oud-gold-edition",
+     "similarity": 78,
+     "verdict": "A popular clone. Close on first spray, drifts a little in the dry down.",
+     "confidence": "medium"
+    }
+   ],
+   "cap": "gold",
+   "tags": [
+    "summer",
+    "spring",
+    "sweet",
+    "compliments",
+    "bold"
+   ]
+  },
+  {
+   "id": "dior-sauvage-edt",
+   "name": "Sauvage Eau de Toilette",
+   "house": "Dior",
+   "year": 2015,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Bergamot",
+    "Pepper"
+   ],
+   "heart": [
+    "Lavender",
+    "Geranium",
+    "Elemi"
+   ],
+   "base": [
+    "Ambroxan",
+    "Cedar",
+    "Labdanum"
+   ],
+   "price": 120,
+   "ml": 100,
+   "palette": [
+    "#1B263B",
+    "#778DA9"
+   ],
+   "bottle": 1,
+   "trending": true,
+   "perfumer": "François Demachy",
+   "about": "Peppery bergamot over a big ambroxan base. Fresh, magnetic and one of the best-selling men's scents in the world.",
+   "dupes": [
+    {
+     "id": "alt-farouche",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-aromatic-star-anise",
+     "similarity": 79,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    },
+    {
+     "id": "alhambra-salvo",
+     "similarity": 78,
+     "verdict": "Fresh peppery ambroxan, close in the first hours.",
+     "confidence": "medium"
+    }
+   ],
+   "cap": "black",
+   "tags": [
+    "spring",
+    "summer",
+    "fresh",
+    "compliments",
+    "office"
+   ]
+  },
+  {
+   "id": "alhambra-toscano-leather",
+   "name": "Toscano Leather",
+   "house": "Maison Alhambra",
+   "year": 2021,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Raspberry",
+    "Saffron"
+   ],
+   "heart": [
+    "Jasmine",
+    "Olibanum"
+   ],
+   "base": [
+    "Leather",
+    "Amber"
+   ],
+   "price": 25,
+   "ml": 80,
+   "palette": [
+    "#5A2A1C",
+    "#C27C4E"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "dossier-woody-oud",
+   "name": "Woody Oud",
+   "house": "Dossier",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Woody Oud",
+   "top": [
+    "Cardamom",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Oud",
+    "Sandalwood"
+   ],
+   "base": [
+    "Vanilla",
+    "Amber"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#4A3626",
+    "#B08D6E"
+   ],
+   "bottle": 0,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-philos-pura",
+   "name": "Philos Pura",
+   "house": "Maison Alhambra",
+   "year": 2022,
+   "gender": "unisex",
+   "family": "Amber Fruity",
+   "top": [
+    "Orange",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Fruity Notes"
+   ],
+   "base": [
+    "White Musk",
+    "Vanilla",
+    "Amber"
+   ],
+   "price": 28,
+   "ml": 100,
+   "palette": [
+    "#F6AE6B",
+    "#FFF1B8"
+   ],
+   "bottle": 2,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-salvo",
+   "name": "Salvo",
+   "house": "Maison Alhambra",
+   "year": 2021,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Bergamot",
+    "Pepper"
+   ],
+   "heart": [
+    "Lavender",
+    "Geranium"
+   ],
+   "base": [
+    "Ambroxan",
+    "Cedar"
+   ],
+   "price": 25,
+   "ml": 100,
+   "palette": [
+    "#22304A",
+    "#8A9BB8"
+   ],
+   "bottle": 4,
+   "dupe": true
+  },
+  {
+   "id": "dossier-ambery-saffron",
+   "name": "Ambery Saffron",
+   "house": "Dossier",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Saffron",
+    "Jasmine"
+   ],
+   "heart": [
+    "Amberwood"
+   ],
+   "base": [
+    "Fir Resin",
+    "Cedar"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#B5332B",
+    "#F7C9B6"
+   ],
+   "bottle": 0,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-baroque-rouge",
+   "name": "Baroque Rouge 540",
+   "house": "Maison Alhambra",
+   "year": 2021,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Saffron",
+    "Jasmine"
+   ],
+   "heart": [
+    "Amberwood",
+    "Ambergris"
+   ],
+   "base": [
+    "Fir Resin",
+    "Cedar"
+   ],
+   "price": 25,
+   "ml": 100,
+   "palette": [
+    "#A4161A",
+    "#F5C6A5"
+   ],
+   "bottle": 1,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-kismet-angel",
+   "name": "Kismet Angel",
+   "house": "Maison Alhambra",
+   "year": 2022,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Cognac",
+    "Cinnamon"
+   ],
+   "heart": [
+    "Tonka Bean",
+    "Praline"
+   ],
+   "base": [
+    "Vanilla",
+    "Sandalwood"
+   ],
+   "price": 28,
+   "ml": 100,
+   "palette": [
+    "#80461B",
+    "#E6B36A"
+   ],
+   "bottle": 2,
+   "dupe": true
+  },
+  {
+   "id": "alhambra-jean-lowe-ombre",
+   "name": "Jean Lowe Ombre",
+   "house": "Maison Alhambra",
+   "year": 2021,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Cardamom"
+   ],
+   "heart": [
+    "Leather",
+    "Jasmine"
+   ],
+   "base": [
+    "Amber",
+    "Moss",
+    "Patchouli"
+   ],
+   "price": 25,
+   "ml": 100,
+   "palette": [
+    "#33221B",
+    "#9C6B48"
+   ],
+   "bottle": 3,
+   "dupe": true
+  },
+  {
+   "id": "montblanc-explorer",
+   "name": "Explorer",
+   "house": "Montblanc",
+   "year": 2019,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Bergamot",
+    "Pink Pepper",
+    "Clary Sage"
+   ],
+   "heart": [
+    "Vetiver",
+    "Leather"
+   ],
+   "base": [
+    "Ambroxan",
+    "Patchouli",
+    "Akigalawood"
+   ],
+   "price": 95,
+   "ml": 100,
+   "palette": [
+    "#5C4A3A",
+    "#C9B79C"
+   ],
+   "bottle": 5,
+   "dupe": true
+  },
+  {
+   "id": "ysl-black-opium",
+   "name": "Black Opium",
+   "house": "Yves Saint Laurent",
+   "year": 2014,
+   "gender": "women",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pear",
+    "Pink Pepper",
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Coffee",
+    "Jasmine",
+    "Bitter Almond"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli",
+    "Cedar"
+   ],
+   "price": 150,
+   "ml": 90,
+   "palette": [
+    "#1A1A1F",
+    "#7B2D5E"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "sweet",
+    "compliments"
+   ],
+   "about": "Black coffee and white flowers over vanilla. A sweet, edgy night-out classic.",
+   "dupes": [
+    {
+     "id": "alt-fleur-noire",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-ambery-vanilla",
+     "similarity": 80,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "trending": true
+  },
+  {
+   "id": "ch-good-girl",
+   "name": "Good Girl",
+   "house": "Carolina Herrera",
+   "year": 2016,
+   "gender": "women",
+   "family": "Amber Floral",
+   "top": [
+    "Almond",
+    "Coffee"
+   ],
+   "heart": [
+    "Jasmine Sambac",
+    "Tuberose"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Cacao",
+    "Vanilla"
+   ],
+   "price": 140,
+   "ml": 80,
+   "palette": [
+    "#14203A",
+    "#C9A45C"
+   ],
+   "bottle": 5,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "sweet",
+    "compliments"
+   ],
+   "about": "Almond, coffee and tuberose on a cocoa and tonka base, in the famous stiletto bottle.",
+   "dupes": [
+    {
+     "id": "alt-stiletto",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-fruity-almond",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Louise Turner",
+   "trending": true
+  },
+  {
+   "id": "dior-jadore",
+   "name": "J'adore",
+   "house": "Dior",
+   "year": 1999,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Pear",
+    "Melon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Tuberose"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla",
+    "Cedar"
+   ],
+   "price": 160,
+   "ml": 100,
+   "palette": [
+    "#E9C46A",
+    "#F6E7B4"
+   ],
+   "bottle": 5,
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "summer",
+    "office",
+    "compliments"
+   ],
+   "about": "A golden bouquet of jasmine, rose and tuberose. Elegant, bright and timeless.",
+   "dupes": [
+    {
+     "id": "alt-lamour",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-fruity-jasmine",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Calice Becker"
+  },
+  {
+   "id": "lancome-lveb",
+   "name": "La Vie Est Belle",
+   "house": "Lancôme",
+   "year": 2012,
+   "gender": "women",
+   "family": "Floral Gourmand",
+   "top": [
+    "Blackcurrant",
+    "Pear"
+   ],
+   "heart": [
+    "Iris",
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Praline",
+    "Vanilla",
+    "Patchouli",
+    "Tonka Bean"
+   ],
+   "price": 150,
+   "ml": 100,
+   "palette": [
+    "#F2B6C6",
+    "#FBE3EA"
+   ],
+   "bottle": 10,
+   "cap": "glass",
+   "tags": [
+    "fall",
+    "winter",
+    "sweet",
+    "compliments",
+    "cozy"
+   ],
+   "about": "Iris and praline wrapped in vanilla. Sweet, warm and joyful.",
+   "dupes": [
+    {
+     "id": "alt-bella-vita",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Polge, Dominique Ropion, Anne Flipo",
+   "trending": true
+  },
+  {
+   "id": "chanel-coco-mlle",
+   "name": "Coco Mademoiselle",
+   "house": "Chanel",
+   "year": 2001,
+   "gender": "women",
+   "family": "Chypre Floral",
+   "top": [
+    "Orange",
+    "Bergamot",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Patchouli",
+    "Vetiver",
+    "Vanilla",
+    "White Musk"
+   ],
+   "price": 170,
+   "ml": 100,
+   "palette": [
+    "#F3D6C8",
+    "#D98E73"
+   ],
+   "bottle": 1,
+   "cap": "glass",
+   "tags": [
+    "spring",
+    "fall",
+    "office",
+    "compliments"
+   ],
+   "about": "Fresh orange over rose and patchouli. Polished, confident and easy to love.",
+   "dupes": [
+    {
+     "id": "alt-mistress",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-woody-oakmoss",
+     "similarity": 79,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    },
+    {
+     "id": "armaf-club-de-nuit-women",
+     "similarity": 76,
+     "verdict": "A popular clone. Close on first spray, drifts a little in the dry down.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jacques Polge"
+  },
+  {
+   "id": "chanel-chance-tendre",
+   "name": "Chance Eau Tendre",
+   "house": "Chanel",
+   "year": 2010,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Grapefruit",
+    "Quince"
+   ],
+   "heart": [
+    "Jasmine",
+    "Hyacinth"
+   ],
+   "base": [
+    "White Musk",
+    "Iris",
+    "Amber"
+   ],
+   "price": 150,
+   "ml": 100,
+   "palette": [
+    "#F7C8D0",
+    "#FBE6EA"
+   ],
+   "bottle": 11,
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "summer",
+    "office",
+    "fresh"
+   ],
+   "about": "Soft grapefruit, jasmine and musk. Light, fruity and very wearable.",
+   "dupes": [
+    {
+     "id": "alt-fortuna",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jacques Polge"
+  },
+  {
+   "id": "chanel-no5",
+   "name": "N°5",
+   "house": "Chanel",
+   "year": 1921,
+   "gender": "women",
+   "family": "Aldehydic Floral",
+   "top": [
+    "Aldehydes",
+    "Neroli",
+    "Bergamot"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Iris"
+   ],
+   "base": [
+    "Sandalwood",
+    "Vanilla",
+    "Vetiver"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#F1E3C2",
+    "#D9C28A"
+   ],
+   "bottle": 1,
+   "cap": "glass",
+   "tags": [
+    "fall",
+    "winter",
+    "office"
+   ],
+   "about": "The aldehydic floral that defined modern perfume. Powdery, bright and iconic.",
+   "dupes": [
+    {
+     "id": "alt-alt-5",
+     "similarity": 78,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Ernest Beaux"
+  },
+  {
+   "id": "chanel-gabrielle",
+   "name": "Gabrielle",
+   "house": "Chanel",
+   "year": 2017,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Grapefruit",
+    "Mandarin"
+   ],
+   "heart": [
+    "Jasmine",
+    "Tuberose",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 150,
+   "ml": 100,
+   "palette": [
+    "#F6EED7",
+    "#E6D3A3"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "summer",
+    "office"
+   ],
+   "about": "A radiant white flower bouquet with a soft woody musk finish.",
+   "dupes": [
+    {
+     "id": "alt-elle",
+     "similarity": 78,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Polge"
+  },
+  {
+   "id": "vr-flowerbomb",
+   "name": "Flowerbomb",
+   "house": "Viktor&Rolf",
+   "year": 2005,
+   "gender": "women",
+   "family": "Amber Floral",
+   "top": [
+    "Bergamot",
+    "Green Tea"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Orchid"
+   ],
+   "base": [
+    "Patchouli",
+    "Musk",
+    "Vanilla"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#F4B6C2",
+    "#E07A9A"
+   ],
+   "bottle": 9,
+   "cap": "rose",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "sweet",
+    "compliments"
+   ],
+   "about": "An explosion of sweet florals over patchouli. Soft, sugary and feminine.",
+   "dupes": [
+    {
+     "id": "alt-petal-explosion",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-gourmand-white-flowers",
+     "similarity": 79,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "dg-light-blue",
+   "name": "Light Blue",
+   "house": "Dolce & Gabbana",
+   "year": 2001,
+   "gender": "women",
+   "family": "Citrus",
+   "top": [
+    "Lemon",
+    "Green Apple",
+    "Bluebell"
+   ],
+   "heart": [
+    "Bamboo",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Cedar",
+    "Musk",
+    "Amber"
+   ],
+   "price": 120,
+   "ml": 100,
+   "palette": [
+    "#9CC9E6",
+    "#E3F1FA"
+   ],
+   "bottle": 0,
+   "cap": "glass",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Crisp lemon and green apple with a clean cedar base. Summer in a bottle.",
+   "dupes": [
+    {
+     "id": "alt-splash",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-citrus-green-apple",
+     "similarity": 80,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Cresp",
+   "trending": true
+  },
+  {
+   "id": "ysl-libre",
+   "name": "Libre",
+   "house": "Yves Saint Laurent",
+   "year": 2019,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Lavender",
+    "Mandarin"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Cedar"
+   ],
+   "price": 150,
+   "ml": 90,
+   "palette": [
+    "#1E1E1E",
+    "#C9A45C"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "spring",
+    "office",
+    "compliments"
+   ],
+   "about": "Lavender meets orange blossom over warm vanilla. Bold yet soft.",
+   "dupes": [
+    {
+     "id": "alt-liberty",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-floral-lavender",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Anne Flipo, Carlos Benaïm",
+   "trending": true
+  },
+  {
+   "id": "kilian-ldbs",
+   "name": "Love, Don't Be Shy",
+   "house": "Kilian",
+   "year": 2007,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Neroli",
+    "Bergamot",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Rose",
+    "Iris"
+   ],
+   "base": [
+    "Caramel",
+    "Vanilla",
+    "Musk"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#F7A8B8",
+    "#C2185B"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "tags": [
+    "winter",
+    "fall",
+    "sweet",
+    "date",
+    "compliments"
+   ],
+   "about": "Marshmallow-soft orange blossom and caramel. Pure sweet addiction.",
+   "dupes": [
+    {
+     "id": "alt-bold-love",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-floral-marshmallow",
+     "similarity": 80,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Calice Becker"
+  },
+  {
+   "id": "gucci-bloom",
+   "name": "Bloom",
+   "house": "Gucci",
+   "year": 2017,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Jasmine"
+   ],
+   "heart": [
+    "Tuberose",
+    "Rangoon Creeper"
+   ],
+   "base": [
+    "Iris"
+   ],
+   "price": 140,
+   "ml": 100,
+   "palette": [
+    "#F4C6CF",
+    "#E79AAB"
+   ],
+   "bottle": 2,
+   "cap": "rose",
+   "tags": [
+    "spring",
+    "office"
+   ],
+   "about": "A lush garden of jasmine and tuberose. Rich, natural and white-floral.",
+   "dupes": [
+    {
+     "id": "alt-floret",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Alberto Morillas"
+  },
+  {
+   "id": "mugler-alien",
+   "name": "Alien",
+   "house": "Mugler",
+   "year": 2005,
+   "gender": "women",
+   "family": "Amber Woody",
+   "top": [
+    "Jasmine Sambac"
+   ],
+   "heart": [
+    "Woody Notes"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 140,
+   "ml": 90,
+   "palette": [
+    "#5B2A86",
+    "#A67BD1"
+   ],
+   "bottle": 3,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "bold",
+    "date"
+   ],
+   "about": "Radiant jasmine on solar amber woods. Mysterious and long-lasting.",
+   "dupes": [
+    {
+     "id": "alt-terrestrial",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-ambery-cedarwood",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Dominique Ropion, Laurent Bruyère"
+  },
+  {
+   "id": "byredo-mojave",
+   "name": "Mojave Ghost",
+   "house": "Byredo",
+   "year": 2014,
+   "gender": "unisex",
+   "family": "Floral Woody Musk",
+   "top": [
+    "Ambrette",
+    "Sapodilla"
+   ],
+   "heart": [
+    "Magnolia",
+    "Violet",
+    "Sandalwood"
+   ],
+   "base": [
+    "Amber",
+    "Cedar",
+    "Musk"
+   ],
+   "price": 300,
+   "ml": 100,
+   "palette": [
+    "#E8E2D6",
+    "#C9B9A3"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "office",
+    "cozy"
+   ],
+   "about": "Soft magnolia and violet on a creamy, woody musk. Quiet and refined.",
+   "dupes": [
+    {
+     "id": "alt-desert-phantom",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-musky-violet",
+     "similarity": 79,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jérôme Epinette"
+  },
+  {
+   "id": "byredo-blanche",
+   "name": "Blanche",
+   "house": "Byredo",
+   "year": 2009,
+   "gender": "women",
+   "family": "Musky",
+   "top": [
+    "Aldehydes",
+    "Pink Pepper",
+    "Rose"
+   ],
+   "heart": [
+    "Peony",
+    "Violet"
+   ],
+   "base": [
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 300,
+   "ml": 100,
+   "palette": [
+    "#F5F5F2",
+    "#E3E3DC"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "summer",
+    "office",
+    "fresh"
+   ],
+   "about": "Clean white laundry in perfume form. Fresh, soapy and pure.",
+   "dupes": [
+    {
+     "id": "alt-white",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jérôme Epinette"
+  },
+  {
+   "id": "byredo-gypsy-water",
+   "name": "Gypsy Water",
+   "house": "Byredo",
+   "year": 2008,
+   "gender": "unisex",
+   "family": "Woody Aromatic",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Pepper",
+    "Juniper"
+   ],
+   "heart": [
+    "Incense",
+    "Pine Needles",
+    "Iris"
+   ],
+   "base": [
+    "Amber",
+    "Vanilla",
+    "Sandalwood"
+   ],
+   "price": 300,
+   "ml": 100,
+   "palette": [
+    "#D9CFC1",
+    "#A89A86"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "fall",
+    "cozy",
+    "office"
+   ],
+   "about": "Pine, incense and vanilla. A warm, earthy walk in the woods.",
+   "dupes": [
+    {
+     "id": "alt-bohemian-water",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jérôme Epinette"
+  },
+  {
+   "id": "ysl-mon-paris",
+   "name": "Mon Paris",
+   "house": "Yves Saint Laurent",
+   "year": 2016,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Strawberry",
+    "Raspberry",
+    "Pear"
+   ],
+   "heart": [
+    "Peony",
+    "Jasmine"
+   ],
+   "base": [
+    "Patchouli",
+    "White Musk"
+   ],
+   "price": 150,
+   "ml": 90,
+   "palette": [
+    "#F2A7C3",
+    "#C51F5D"
+   ],
+   "bottle": 3,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "date",
+    "sweet"
+   ],
+   "about": "Juicy red berries and peony over patchouli. Romantic and sweet.",
+   "dupes": [
+    {
+     "id": "dossier-fruity-brown-sugar",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "tf-lost-cherry",
+   "name": "Lost Cherry",
+   "house": "Tom Ford",
+   "year": 2018,
+   "gender": "unisex",
+   "family": "Fruity Gourmand",
+   "top": [
+    "Black Cherry",
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Sandalwood",
+    "Vanilla"
+   ],
+   "price": 395,
+   "ml": 50,
+   "palette": [
+    "#7B0F1F",
+    "#C0283A"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "sweet",
+    "bold"
+   ],
+   "about": "Boozy black cherry and almond over tonka. Decadent and addictive.",
+   "dupes": [
+    {
+     "id": "alt-cherry-smash",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    },
+    {
+     "id": "dossier-ambery-cherry",
+     "similarity": 80,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Louise Turner",
+   "trending": true
+  },
+  {
+   "id": "tf-bitter-peach",
+   "name": "Bitter Peach",
+   "house": "Tom Ford",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Fruity Gourmand",
+   "top": [
+    "Peach",
+    "Blood Orange",
+    "Cardamom"
+   ],
+   "heart": [
+    "Rum",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli",
+    "Sandalwood"
+   ],
+   "price": 395,
+   "ml": 50,
+   "palette": [
+    "#F08A4B",
+    "#B3401F"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "summer",
+    "fall",
+    "date",
+    "sweet"
+   ],
+   "about": "Ripe peach and rum on a sensual vanilla base.",
+   "dupes": [
+    {
+     "id": "alt-peach-smash",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "tf-soleil-blanc",
+   "name": "Soleil Blanc",
+   "house": "Tom Ford",
+   "year": 2016,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Bergamot",
+    "Cardamom",
+    "Pistachio"
+   ],
+   "heart": [
+    "Ylang-Ylang",
+    "Jasmine",
+    "Tuberose"
+   ],
+   "base": [
+    "Coconut",
+    "Amber",
+    "Tonka Bean"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#F7E9C8",
+    "#E3C27A"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "summer",
+    "sweet",
+    "fresh"
+   ],
+   "about": "Coconut, ylang and amber. The scent of sun-warmed skin on vacation.",
+   "dupes": [
+    {
+     "id": "alt-halo-heat",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "tf-fabulous",
+   "name": "Fabulous",
+   "house": "Tom Ford",
+   "year": 2017,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Lavender",
+    "Clary Sage",
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Leather",
+    "Iris"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Cashmeran",
+    "Amber"
+   ],
+   "price": 395,
+   "ml": 50,
+   "palette": [
+    "#E8E8E8",
+    "#9E9E9E"
+   ],
+   "bottle": 1,
+   "cap": "silver",
+   "tags": [
+    "fall",
+    "winter",
+    "bold",
+    "date"
+   ],
+   "about": "Creamy leather, lavender and almond. Loud, plush and unforgettable.",
+   "dupes": [
+    {
+     "id": "alt-absolutely-fantastic",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "tf-black-orchid",
+   "name": "Black Orchid",
+   "house": "Tom Ford",
+   "year": 2006,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Truffle",
+    "Blackcurrant",
+    "Ylang-Ylang"
+   ],
+   "heart": [
+    "Orchid",
+    "Spices",
+    "Fruity Notes"
+   ],
+   "base": [
+    "Patchouli",
+    "Vanilla",
+    "Incense",
+    "Sandalwood"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#1A0F1F",
+    "#5E2C6B"
+   ],
+   "bottle": 3,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "bold"
+   ],
+   "about": "Dark truffle, black orchid and patchouli. Rich, velvety and dramatic.",
+   "dupes": [
+    {
+     "id": "alt-truffle",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "David Apel, Pierre Négrin"
+  },
+  {
+   "id": "tf-neroli-portofino",
+   "name": "Neroli Portofino",
+   "house": "Tom Ford",
+   "year": 2011,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Bergamot",
+    "Mandarin",
+    "Lemon",
+    "Lavender"
+   ],
+   "heart": [
+    "Neroli",
+    "Orange Blossom",
+    "Jasmine"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#3BA3C9",
+    "#BDE6F2"
+   ],
+   "bottle": 1,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "A sparkling Italian Riviera cologne of neroli and citrus.",
+   "dupes": [
+    {
+     "id": "alt-just-porto",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Rodrigo Flores-Roux"
+  },
+  {
+   "id": "tf-vanilla-sex",
+   "name": "Vanilla Sex",
+   "house": "Tom Ford",
+   "year": 2024,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Vanilla"
+   ],
+   "base": [
+    "Sandalwood",
+    "Tonka Bean"
+   ],
+   "price": 395,
+   "ml": 50,
+   "palette": [
+    "#F3E3C8",
+    "#D9B98A"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "sweet",
+    "cozy"
+   ],
+   "about": "A creamy, almond-kissed vanilla that sits close and warm on skin.",
+   "dupes": [
+    {
+     "id": "dossier-gourmand-vanilla",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "trending": true
+  },
+  {
+   "id": "kilian-ggbg",
+   "name": "Good Girl Gone Bad",
+   "house": "Kilian",
+   "year": 2012,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Osmanthus",
+    "Jasmine"
+   ],
+   "heart": [
+    "Tuberose",
+    "Rose",
+    "Narcissus"
+   ],
+   "base": [
+    "Cedar",
+    "Amber"
+   ],
+   "price": 295,
+   "ml": 50,
+   "palette": [
+    "#5BC0BE",
+    "#1E6F6E"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "date",
+    "compliments"
+   ],
+   "about": "Osmanthus, tuberose and rose. A sweet, sexy white floral.",
+   "dupes": [
+    {
+     "id": "alt-girl-gone-wild",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Alberto Morillas"
+  },
+  {
+   "id": "lelabo-another13",
+   "name": "Another 13",
+   "house": "Le Labo",
+   "year": 2010,
+   "gender": "unisex",
+   "family": "Musky",
+   "top": [
+    "Pear",
+    "Apple"
+   ],
+   "heart": [
+    "Ambrette",
+    "Jasmine"
+   ],
+   "base": [
+    "Ambroxan",
+    "Musk",
+    "Moss"
+   ],
+   "price": 230,
+   "ml": 50,
+   "palette": [
+    "#EDEAE2",
+    "#C9C3B6"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "office",
+    "cozy",
+    "compliments"
+   ],
+   "about": "Ambroxan and musk with a hint of pear. A warm, addictive skin scent.",
+   "dupes": [
+    {
+     "id": "alt-simply-another",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Nathalie Feisthauer"
+  },
+  {
+   "id": "lelabo-the-noir-29",
+   "name": "Thé Noir 29",
+   "house": "Le Labo",
+   "year": 2015,
+   "gender": "unisex",
+   "family": "Woody",
+   "top": [
+    "Bergamot",
+    "Fig",
+    "Bay Leaf"
+   ],
+   "heart": [
+    "Black Tea",
+    "Cedar"
+   ],
+   "base": [
+    "Vetiver",
+    "Tobacco",
+    "Musk"
+   ],
+   "price": 230,
+   "ml": 50,
+   "palette": [
+    "#3B2A1E",
+    "#8C6A4F"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy",
+    "office"
+   ],
+   "about": "Smoky black tea, fig and tobacco. Dry, elegant and cozy.",
+   "dupes": [
+    {
+     "id": "alt-simply-noir",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Frank Voelkl"
+  },
+  {
+   "id": "creed-viw",
+   "name": "Virgin Island Water",
+   "house": "Creed",
+   "year": 2007,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Lime",
+    "Bergamot",
+    "Coconut"
+   ],
+   "heart": [
+    "Ginger",
+    "Jasmine"
+   ],
+   "base": [
+    "Rum",
+    "Musk",
+    "Sugar Cane"
+   ],
+   "price": 495,
+   "ml": 100,
+   "palette": [
+    "#2EC4B6",
+    "#CBF3F0"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "fresh",
+    "compliments"
+   ],
+   "about": "Lime, coconut and white rum. A Caribbean holiday in a bottle.",
+   "dupes": [
+    {
+     "id": "alt-caribbean-water",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Creed"
+  },
+  {
+   "id": "creed-millesime-imperial",
+   "name": "Millésime Impérial",
+   "house": "Creed",
+   "year": 1995,
+   "gender": "unisex",
+   "family": "Aquatic",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Mandarin"
+   ],
+   "heart": [
+    "Sea Salt",
+    "Iris"
+   ],
+   "base": [
+    "Musk",
+    "Woody Notes"
+   ],
+   "price": 495,
+   "ml": 100,
+   "palette": [
+    "#D4AF37",
+    "#F3E5AB"
+   ],
+   "bottle": 0,
+   "cap": "gold",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Sea salt, citrus and iris over soft musk. Golden, salty freshness.",
+   "dupes": [
+    {
+     "id": "alt-sovereign",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Olivier Creed"
+  },
+  {
+   "id": "creed-aventus-her",
+   "name": "Aventus for Her",
+   "house": "Creed",
+   "year": 2016,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Green Apple",
+    "Lemon",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Rose",
+    "Patchouli"
+   ],
+   "base": [
+    "Peach",
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 450,
+   "ml": 75,
+   "palette": [
+    "#7FB7C9",
+    "#DDEFF4"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "office",
+    "compliments"
+   ],
+   "about": "Green apple, rose and peach on a musky base. Fresh, chic and fruity.",
+   "dupes": [
+    {
+     "id": "alt-senorita",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "pdm-layton",
+   "name": "Layton",
+   "house": "Parfums de Marly",
+   "year": 2016,
+   "gender": "men",
+   "family": "Amber Spicy",
+   "top": [
+    "Apple",
+    "Lavender",
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Geranium",
+    "Violet",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Cardamom",
+    "Pink Pepper",
+    "Sandalwood"
+   ],
+   "price": 335,
+   "ml": 125,
+   "palette": [
+    "#2D3E6E",
+    "#C9A45C"
+   ],
+   "bottle": 3,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "compliments",
+    "bold"
+   ],
+   "about": "Apple, lavender and vanilla with a spicy kick. A crowd-pleasing powerhouse.",
+   "dupes": [
+    {
+     "id": "alt-stallion",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Hamid Merati-Kashani",
+   "trending": true
+  },
+  {
+   "id": "roja-elysium",
+   "name": "Elysium Pour Homme",
+   "house": "Roja Parfums",
+   "year": 2017,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Vetiver",
+    "Juniper",
+    "Blackcurrant"
+   ],
+   "base": [
+    "Ambergris",
+    "Leather",
+    "Musk"
+   ],
+   "price": 395,
+   "ml": 100,
+   "palette": [
+    "#E8E3D3",
+    "#A6935B"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Bright grapefruit and vetiver over ambergris. Clean, bold and luxurious.",
+   "dupes": [
+    {
+     "id": "alt-nirvana",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Roja Dove"
+  },
+  {
+   "id": "mfk-724",
+   "name": "724",
+   "house": "Maison Francis Kurkdjian",
+   "year": 2017,
+   "gender": "unisex",
+   "family": "Musky",
+   "top": [
+    "Bergamot",
+    "Aldehydes"
+   ],
+   "heart": [
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Sandalwood",
+    "White Musk"
+   ],
+   "price": 245,
+   "ml": 70,
+   "palette": [
+    "#E7EEF2",
+    "#B8C7D1"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "office",
+    "fresh"
+   ],
+   "about": "Clean white flowers and musk, inspired by New York at all hours.",
+   "dupes": [
+    {
+     "id": "alt-212",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Francis Kurkdjian"
+  },
+  {
+   "id": "mfk-gf-gold",
+   "name": "Gentle Fluidity Gold",
+   "house": "Maison Francis Kurkdjian",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Juniper",
+    "Coriander",
+    "Nutmeg"
+   ],
+   "heart": [
+    "Musk"
+   ],
+   "base": [
+    "Vanilla",
+    "Amberwood"
+   ],
+   "price": 245,
+   "ml": 70,
+   "palette": [
+    "#C9A45C",
+    "#F3E5AB"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy",
+    "sweet"
+   ],
+   "about": "Juniper and vanilla melt into a warm amber musk. Soft and sensual.",
+   "dupes": [
+    {
+     "id": "alt-tender-fluency-gold",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Francis Kurkdjian"
+  },
+  {
+   "id": "mfk-gf-silver",
+   "name": "Gentle Fluidity Silver",
+   "house": "Maison Francis Kurkdjian",
+   "year": 2019,
+   "gender": "unisex",
+   "family": "Woody Aromatic",
+   "top": [
+    "Juniper",
+    "Coriander",
+    "Nutmeg"
+   ],
+   "heart": [
+    "Musk"
+   ],
+   "base": [
+    "Woody Notes",
+    "Amberwood"
+   ],
+   "price": 245,
+   "ml": 70,
+   "palette": [
+    "#C0C0C0",
+    "#EDEDED"
+   ],
+   "bottle": 1,
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "office",
+    "fresh"
+   ],
+   "about": "The same notes as Gold, turned fresh, woody and aromatic.",
+   "dupes": [
+    {
+     "id": "alt-tender-fluency-silver",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Francis Kurkdjian"
+  },
+  {
+   "id": "pdm-delina-exclusif",
+   "name": "Delina Exclusif",
+   "house": "Parfums de Marly",
+   "year": 2018,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Lychee",
+    "Pear",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Incense"
+   ],
+   "base": [
+    "Vanilla",
+    "Amber",
+    "Woody Notes"
+   ],
+   "price": 375,
+   "ml": 75,
+   "palette": [
+    "#C2185B",
+    "#F8BBD0"
+   ],
+   "bottle": 3,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "compliments"
+   ],
+   "about": "A deeper, richer Delina with incense, rose and vanilla.",
+   "dupes": [
+    {
+     "id": "alt-duchess-exclusif",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Quentin Bisch"
+  },
+  {
+   "id": "lv-limmensite",
+   "name": "L'Immensité",
+   "house": "Louis Vuitton",
+   "year": 2018,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Grapefruit",
+    "Ginger",
+    "Bergamot"
+   ],
+   "heart": [
+    "Sage",
+    "Geranium"
+   ],
+   "base": [
+    "Ambroxan",
+    "Labdanum"
+   ],
+   "price": 330,
+   "ml": 100,
+   "palette": [
+    "#9FB7C8",
+    "#E3ECF1"
+   ],
+   "bottle": 1,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "fresh",
+    "office"
+   ],
+   "about": "Juicy grapefruit and ginger on a salty ambroxan trail. Fresh and vast.",
+   "dupes": [
+    {
+     "id": "alt-immense",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Jacques Cavallier Belletrud"
+  },
+  {
+   "id": "versace-eros",
+   "name": "Eros",
+   "house": "Versace",
+   "year": 2012,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Mint",
+    "Green Apple",
+    "Lemon"
+   ],
+   "heart": [
+    "Tonka Bean",
+    "Ambroxan",
+    "Geranium"
+   ],
+   "base": [
+    "Vanilla",
+    "Vetiver",
+    "Oakmoss",
+    "Cedar"
+   ],
+   "price": 115,
+   "ml": 100,
+   "palette": [
+    "#1FA4A4",
+    "#7EE0D8"
+   ],
+   "bottle": 0,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "bold",
+    "compliments"
+   ],
+   "about": "Mint, green apple and vanilla. Loud, sweet and made to be noticed.",
+   "dupes": [
+    {
+     "id": "alt-lust",
+     "similarity": 82,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Aurélien Guichard",
+   "trending": true
+  },
+  {
+   "id": "rl-polo-blue",
+   "name": "Polo Blue",
+   "house": "Ralph Lauren",
+   "year": 2003,
+   "gender": "men",
+   "family": "Aquatic",
+   "top": [
+    "Melon",
+    "Cucumber",
+    "Mandarin"
+   ],
+   "heart": [
+    "Basil",
+    "Sage",
+    "Geranium"
+   ],
+   "base": [
+    "Musk",
+    "Suede",
+    "Woody Notes"
+   ],
+   "price": 105,
+   "ml": 125,
+   "palette": [
+    "#1F4E8C",
+    "#8FB3E0"
+   ],
+   "bottle": 6,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Cool melon and cucumber with a soft suede base. A fresh aquatic staple.",
+   "dupes": [
+    {
+     "id": "alt-blue-horse",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "ysl-tuxedo",
+   "name": "Tuxedo",
+   "house": "Yves Saint Laurent",
+   "year": 2015,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Violet Leaf",
+    "Coriander",
+    "Black Pepper"
+   ],
+   "heart": [
+    "Rose",
+    "Lily of the Valley"
+   ],
+   "base": [
+    "Patchouli",
+    "Vanilla",
+    "Ambergris"
+   ],
+   "price": 260,
+   "ml": 75,
+   "palette": [
+    "#121212",
+    "#3D3D3D"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "date",
+    "cozy"
+   ],
+   "about": "Patchouli and vanilla with a spicy pepper edge. Sleek evening wear.",
+   "dupes": [
+    {
+     "id": "alt-suit--tie",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "jm-wss",
+   "name": "Wood Sage & Sea Salt",
+   "house": "Jo Malone London",
+   "year": 2014,
+   "gender": "unisex",
+   "family": "Aquatic",
+   "top": [
+    "Ambrette",
+    "Sea Salt"
+   ],
+   "heart": [
+    "Sage",
+    "Grapefruit"
+   ],
+   "base": [
+    "Seaweed",
+    "Woody Notes"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#E6E2D8",
+    "#B9B3A3"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Windswept sea salt and sage. A breezy walk along the coast.",
+   "dupes": [
+    {
+     "id": "alt-driftwood",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Christine Nagel"
+  },
+  {
+   "id": "replica-jazz-club",
+   "name": "Jazz Club",
+   "house": "Maison Margiela",
+   "year": 2013,
+   "gender": "men",
+   "family": "Leather",
+   "top": [
+    "Pink Pepper",
+    "Lemon",
+    "Neroli"
+   ],
+   "heart": [
+    "Rum",
+    "Clary Sage",
+    "Vetiver"
+   ],
+   "base": [
+    "Tobacco Leaf",
+    "Vanilla"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#6B3E26",
+    "#C98B57"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy",
+    "date"
+   ],
+   "about": "Rum, tobacco and vanilla in a smoky jazz bar. Warm and boozy.",
+   "dupes": [
+    {
+     "id": "alt-saxophone",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Alienor Massenet"
+  },
+  {
+   "id": "replica-fireplace",
+   "name": "By the Fireplace",
+   "house": "Maison Margiela",
+   "year": 2015,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pink Pepper",
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Chestnut",
+    "Guaiac Wood"
+   ],
+   "base": [
+    "Vanilla",
+    "Cashmeran"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#8C3B1F",
+    "#E0A060"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "winter",
+    "fall",
+    "cozy",
+    "sweet"
+   ],
+   "about": "Smoky chestnut and vanilla by a crackling fire. Pure winter comfort.",
+   "dupes": [
+    {
+     "id": "alt-fireside-marshmallow",
+     "similarity": 81,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Marie Salamagne",
+   "trending": true
+  },
+  {
+   "id": "replica-bubble-bath",
+   "name": "Bubble Bath",
+   "house": "Maison Margiela",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Musky",
+   "top": [
+    "Bergamot",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Lavender",
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Coconut",
+    "White Musk",
+    "Patchouli"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#CFE8F5",
+    "#F7FBFD"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "summer",
+    "fresh",
+    "office",
+    "cozy"
+   ],
+   "about": "Soap bubbles, lavender and coconut milk. The cleanest scent there is.",
+   "dupes": [
+    {
+     "id": "alt-suds",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "diptyque-do-son",
+   "name": "Do Son",
+   "house": "Diptyque",
+   "year": 2005,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Orange Blossom",
+    "Rose",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Tuberose"
+   ],
+   "base": [
+    "Musk",
+    "Benzoin"
+   ],
+   "price": 190,
+   "ml": 100,
+   "palette": [
+    "#F5F0E6",
+    "#2B2B2B"
+   ],
+   "bottle": 11,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "summer",
+    "date"
+   ],
+   "about": "Tuberose carried on a sea breeze. Airy, sunny and romantic.",
+   "dupes": [
+    {
+     "id": "alt-ha-long",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Fabrice Pellegrin"
+  },
+  {
+   "id": "dg-lb-homme",
+   "name": "Light Blue Pour Homme",
+   "house": "Dolce & Gabbana",
+   "year": 2007,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Grapefruit",
+    "Bergamot",
+    "Mandarin",
+    "Juniper"
+   ],
+   "heart": [
+    "Pepper",
+    "Rosemary",
+    "Rosewood"
+   ],
+   "base": [
+    "Musk",
+    "Incense",
+    "Oakmoss"
+   ],
+   "price": 115,
+   "ml": 125,
+   "palette": [
+    "#3F7FBF",
+    "#BFD9F2"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "fresh",
+    "office"
+   ],
+   "about": "Crisp grapefruit, juniper and pepper. Clean Mediterranean freshness.",
+   "dupes": [
+    {
+     "id": "alt-splish",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Alberto Morillas"
+  },
+  {
+   "id": "armani-adg",
+   "name": "Acqua di Giò",
+   "house": "Giorgio Armani",
+   "year": 1996,
+   "gender": "men",
+   "family": "Aquatic",
+   "top": [
+    "Lime",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Sea Notes",
+    "Jasmine",
+    "Rosemary"
+   ],
+   "base": [
+    "Musk",
+    "Cedar",
+    "Patchouli"
+   ],
+   "price": 120,
+   "ml": 100,
+   "palette": [
+    "#7FA7B8",
+    "#DCE8EE"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office",
+    "compliments"
+   ],
+   "about": "The original fresh aquatic: citrus, sea notes and soft woods.",
+   "dupes": [
+    {
+     "id": "dossier-aquatic-lime",
+     "similarity": 80,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Alberto Morillas"
+  },
+  {
+   "id": "tf-for-men",
+   "name": "Tom Ford for Men",
+   "house": "Tom Ford",
+   "year": 2007,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Ginger",
+    "Mandarin",
+    "Lemon",
+    "Basil"
+   ],
+   "heart": [
+    "Tobacco Leaf",
+    "Violet Leaf",
+    "Pepper"
+   ],
+   "base": [
+    "Amber",
+    "Vetiver",
+    "Cedar",
+    "Oakmoss"
+   ],
+   "price": 140,
+   "ml": 100,
+   "palette": [
+    "#3A2A1E",
+    "#8C6A4F"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "office"
+   ],
+   "about": "Ginger, tobacco leaf and amber. Polished, warm and grown-up.",
+   "dupes": [
+    {
+     "id": "dossier-woody-ginger",
+     "similarity": 78,
+     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "replica-matcha",
+   "name": "Matcha Meditation",
+   "house": "Maison Margiela",
+   "year": 2021,
+   "gender": "unisex",
+   "family": "Aromatic Green",
+   "top": [
+    "Matcha Tea",
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "White Chocolate",
+    "Cedar",
+    "Moss"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#7FA36B",
+    "#D7E6C8"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "office",
+    "cozy"
+   ],
+   "about": "Creamy matcha with a touch of white chocolate. Calm and modern.",
+   "dupes": [
+    {
+     "id": "alt-serene-green-tea",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "replica-springtime",
+   "name": "Springtime in a Park",
+   "house": "Maison Margiela",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Pear",
+    "Bergamot",
+    "Blackcurrant"
+   ],
+   "heart": [
+    "Lily of the Valley",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Musk",
+    "Ambroxan"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#F6D6E0",
+    "#C7E3C4"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "spring",
+    "office",
+    "fresh"
+   ],
+   "about": "Lily of the valley and pear on a sunny spring morning.",
+   "dupes": [
+    {
+     "id": "alt-springtide",
+     "similarity": 78,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "mfk-amyris-femme",
+   "name": "Amyris Femme",
+   "house": "Maison Francis Kurkdjian",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Orange Blossom",
+    "Lemon"
+   ],
+   "heart": [
+    "Amyris",
+    "Iris"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 245,
+   "ml": 70,
+   "palette": [
+    "#F4E1C1",
+    "#E2B97F"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "fall",
+    "office"
+   ],
+   "about": "Sunny amyris wood and iris with soft citrus blossoms.",
+   "dupes": [
+    {
+     "id": "alt-iris-femme",
+     "similarity": 78,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ],
+   "perfumer": "Francis Kurkdjian"
+  },
+  {
+   "id": "creed-viking-cologne",
+   "name": "Viking Cologne",
+   "house": "Creed",
+   "year": null,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Lavender",
+    "Geranium"
+   ],
+   "base": [
+    "Sandalwood",
+    "Vetiver",
+    "Ambergris"
+   ],
+   "price": 495,
+   "ml": 100,
+   "palette": [
+    "#7A8C99",
+    "#D3DCE2"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Bright lemon and lavender over sandalwood. A crisp, modern cologne.",
+   "dupes": [
+    {
+     "id": "alt-corsair-cologne",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "bond9-greenwich",
+   "name": "Greenwich Village",
+   "house": "Bond No. 9",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral Fruity",
+   "top": [
+    "Mandarin",
+    "Lemon"
+   ],
+   "heart": [
+    "Jasmine",
+    "Water Lily"
+   ],
+   "base": [
+    "Ambroxan",
+    "Musk",
+    "Vanilla",
+    "Oakmoss"
+   ],
+   "price": 390,
+   "ml": 100,
+   "palette": [
+    "#2E7D32",
+    "#A5D6A7"
+   ],
+   "bottle": 9,
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "summer",
+    "office"
+   ],
+   "about": "Sweet fruity citrus and jasmine on soft musk.",
+   "dupes": [
+    {
+     "id": "alt-gables",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "bond9-wall-street",
+   "name": "Wall Street",
+   "house": "Bond No. 9",
+   "year": 2004,
+   "gender": "unisex",
+   "family": "Aquatic",
+   "top": [
+    "Sea Notes",
+    "Lemon"
+   ],
+   "heart": [
+    "Seaweed",
+    "Cucumber"
+   ],
+   "base": [
+    "Musk",
+    "Moss"
+   ],
+   "price": 390,
+   "ml": 100,
+   "palette": [
+    "#4A7DB5",
+    "#C3D8EE"
+   ],
+   "bottle": 9,
+   "cap": "silver",
+   "tags": [
+    "summer",
+    "fresh",
+    "office"
+   ],
+   "about": "Cool marine and cucumber notes. Crisp, aquatic and energetic.",
+   "dupes": [
+    {
+     "id": "alt-brickell",
+     "similarity": 78,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "bond9-peace-him",
+   "name": "The Scent of Peace for Him",
+   "house": "Bond No. 9",
+   "year": 2014,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Pineapple",
+    "Bergamot",
+    "Juniper"
+   ],
+   "heart": [
+    "Blackcurrant"
+   ],
+   "base": [
+    "Cedar",
+    "Vetiver"
+   ],
+   "price": 390,
+   "ml": 100,
+   "palette": [
+    "#1E3A6E",
+    "#8FA9D6"
+   ],
+   "bottle": 9,
+   "cap": "silver",
+   "tags": [
+    "spring",
+    "summer",
+    "fresh",
+    "compliments"
+   ],
+   "about": "Juicy pineapple, juniper and vetiver. A fresh, upbeat signature.",
+   "dupes": [
+    {
+     "id": "alt-the-scent-of-beach",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "dior-tobacolor",
+   "name": "Tobacolor",
+   "house": "Dior",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Peach",
+    "Honey"
+   ],
+   "heart": [
+    "Tobacco"
+   ],
+   "base": [
+    "Musk",
+    "Woody Notes"
+   ],
+   "price": 395,
+   "ml": 125,
+   "palette": [
+    "#B5651D",
+    "#E8B170"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy",
+    "sweet"
+   ],
+   "about": "Honeyed tobacco and ripe peach. Smooth, sweet and smoky.",
+   "dupes": [
+    {
+     "id": "alt-rainbow-leaves",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "tf-rose-prick",
+   "name": "Rose Prick",
+   "house": "Tom Ford",
+   "year": 2020,
+   "gender": "unisex",
+   "family": "Floral",
+   "top": [
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Rose",
+    "Turkish Rose"
+   ],
+   "base": [
+    "Patchouli",
+    "Tonka Bean"
+   ],
+   "price": 395,
+   "ml": 50,
+   "palette": [
+    "#E8A0B4",
+    "#F8D7E0"
+   ],
+   "bottle": 1,
+   "cap": "gold",
+   "tags": [
+    "spring",
+    "date",
+    "compliments"
+   ],
+   "about": "A spicy, thorny bouquet of roses over patchouli.",
+   "dupes": [
+    {
+     "id": "alt-thorned-rose",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "lelabo-bergamote22",
+   "name": "Bergamote 22",
+   "house": "Le Labo",
+   "year": 2006,
+   "gender": "unisex",
+   "family": "Citrus",
+   "top": [
+    "Bergamot",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Petitgrain"
+   ],
+   "base": [
+    "Musk",
+    "Vetiver",
+    "Amber"
+   ],
+   "price": 230,
+   "ml": 50,
+   "palette": [
+    "#D7E36B",
+    "#F4F8D2"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "tags": [
+    "summer",
+    "spring",
+    "fresh",
+    "office"
+   ],
+   "about": "Sparkling bergamot and grapefruit on musk. Bright and effortless.",
+   "dupes": [
+    {
+     "id": "alt-simply-bergamot",
+     "similarity": 80,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "replica-coffee-break",
+   "name": "Coffee Break",
+   "house": "Maison Margiela",
+   "year": null,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Coffee",
+    "Lavender"
+   ],
+   "base": [
+    "Vanilla",
+    "Cedar",
+    "Vetiver"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#6F4E37",
+    "#C8A27A"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy",
+    "sweet"
+   ],
+   "about": "Milky coffee and lavender. Like a quiet afternoon at the café.",
+   "dupes": [
+    {
+     "id": "alt-cafe",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "replica-whispers",
+   "name": "Whispers in the Library",
+   "house": "Maison Margiela",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pepper"
+   ],
+   "heart": [
+    "Cedar",
+    "Woody Notes"
+   ],
+   "base": [
+    "Vanilla"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#8B6B47",
+    "#D8C3A5"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "fall",
+    "winter",
+    "cozy"
+   ],
+   "about": "Old books, soft woods and dusty vanilla. Calm and nostalgic.",
+   "dupes": [
+    {
+     "id": "alt-novel",
+     "similarity": 78,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "replica-beach-walk",
+   "name": "Beach Walk",
+   "house": "Maison Margiela",
+   "year": 2012,
+   "gender": "unisex",
+   "family": "Floral",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Ylang-Ylang",
+    "Coconut",
+    "Heliotrope"
+   ],
+   "base": [
+    "Musk",
+    "Cedar"
+   ],
+   "price": 165,
+   "ml": 100,
+   "palette": [
+    "#F2D7A6",
+    "#A8D8E8"
+   ],
+   "bottle": 7,
+   "cap": "black",
+   "tags": [
+    "summer",
+    "fresh"
+   ],
+   "about": "Coconut milk, ylang and sun-warmed musk. A day at the beach.",
+   "dupes": [
+    {
+     "id": "alt-beach-side",
+     "similarity": 79,
+     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
+     "confidence": "medium"
+    }
+   ]
+  },
+  {
+   "id": "alt-fleur-noire",
+   "name": "Fleur Noire",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pear",
+    "Pink Pepper",
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Coffee",
+    "Jasmine",
+    "Bitter Almond"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli",
+    "Cedar"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#1A1A1F",
+    "#7B2D5E"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-ambery-vanilla",
+   "name": "Ambery Vanilla",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pear",
+    "Pink Pepper",
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Coffee",
+    "Jasmine",
+    "Bitter Almond"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli",
+    "Cedar"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#1A1A1F",
+    "#7B2D5E"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-stiletto",
+   "name": "Stiletto",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Floral",
+   "top": [
+    "Almond",
+    "Coffee"
+   ],
+   "heart": [
+    "Jasmine Sambac",
+    "Tuberose"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Cacao",
+    "Vanilla"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#14203A",
+    "#C9A45C"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-fruity-almond",
+   "name": "Fruity Almond",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Floral",
+   "top": [
+    "Almond",
+    "Coffee"
+   ],
+   "heart": [
+    "Jasmine Sambac",
+    "Tuberose"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Cacao",
+    "Vanilla"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#14203A",
+    "#C9A45C"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-lamour",
+   "name": "L'amour",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Pear",
+    "Melon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Tuberose"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla",
+    "Cedar"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#E9C46A",
+    "#F6E7B4"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-fruity-jasmine",
+   "name": "Fruity Jasmine",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Pear",
+    "Melon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Tuberose"
+   ],
+   "base": [
+    "Musk",
+    "Vanilla",
+    "Cedar"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#E9C46A",
+    "#F6E7B4"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-bella-vita",
+   "name": "Bella Vita",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Gourmand",
+   "top": [
+    "Blackcurrant",
+    "Pear"
+   ],
+   "heart": [
+    "Iris",
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Praline",
+    "Vanilla",
+    "Patchouli",
+    "Tonka Bean"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#F2B6C6",
+    "#FBE3EA"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-mistress",
+   "name": "Mistress",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Chypre Floral",
+   "top": [
+    "Orange",
+    "Bergamot",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Patchouli",
+    "Vetiver",
+    "Vanilla",
+    "White Musk"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#F3D6C8",
+    "#D98E73"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-woody-oakmoss",
+   "name": "Woody Oakmoss",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Chypre Floral",
+   "top": [
+    "Orange",
+    "Bergamot",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Patchouli",
+    "Vetiver",
+    "Vanilla",
+    "White Musk"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#F3D6C8",
+    "#D98E73"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "armaf-club-de-nuit-women",
+   "name": "Club de Nuit Women",
+   "house": "Armaf",
+   "year": null,
+   "gender": "women",
+   "family": "Chypre Floral",
+   "top": [
+    "Orange",
+    "Bergamot",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Patchouli",
+    "Vetiver",
+    "Vanilla",
+    "White Musk"
+   ],
+   "price": 35,
+   "ml": 105,
+   "palette": [
+    "#F3D6C8",
+    "#D98E73"
+   ],
+   "bottle": 3,
+   "cap": "gold",
+   "dupe": true
+  },
+  {
+   "id": "alt-fortuna",
+   "name": "Fortuna",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Grapefruit",
+    "Quince"
+   ],
+   "heart": [
+    "Jasmine",
+    "Hyacinth"
+   ],
+   "base": [
+    "White Musk",
+    "Iris",
+    "Amber"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#F7C8D0",
+    "#FBE6EA"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-alt-5",
+   "name": "Alt. 5",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Aldehydic Floral",
+   "top": [
+    "Aldehydes",
+    "Neroli",
+    "Bergamot"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Iris"
+   ],
+   "base": [
+    "Sandalwood",
+    "Vanilla",
+    "Vetiver"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#F1E3C2",
+    "#D9C28A"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-elle",
+   "name": "Elle",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Grapefruit",
+    "Mandarin"
+   ],
+   "heart": [
+    "Jasmine",
+    "Tuberose",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#F6EED7",
+    "#E6D3A3"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-petal-explosion",
+   "name": "Petal Explosion",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Floral",
+   "top": [
+    "Bergamot",
+    "Green Tea"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Orchid"
+   ],
+   "base": [
+    "Patchouli",
+    "Musk",
+    "Vanilla"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#F4B6C2",
+    "#E07A9A"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-gourmand-white-flowers",
+   "name": "Gourmand White Flowers",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Floral",
+   "top": [
+    "Bergamot",
+    "Green Tea"
+   ],
+   "heart": [
+    "Jasmine",
+    "Rose",
+    "Orchid"
+   ],
+   "base": [
+    "Patchouli",
+    "Musk",
+    "Vanilla"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#F4B6C2",
+    "#E07A9A"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-splash",
+   "name": "Splash",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Citrus",
+   "top": [
+    "Lemon",
+    "Green Apple",
+    "Bluebell"
+   ],
+   "heart": [
+    "Bamboo",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Cedar",
+    "Musk",
+    "Amber"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#9CC9E6",
+    "#E3F1FA"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-citrus-green-apple",
+   "name": "Citrus Green Apple",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Citrus",
+   "top": [
+    "Lemon",
+    "Green Apple",
+    "Bluebell"
+   ],
+   "heart": [
+    "Bamboo",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Cedar",
+    "Musk",
+    "Amber"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#9CC9E6",
+    "#E3F1FA"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-liberty",
+   "name": "Liberty",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Lavender",
+    "Mandarin"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Cedar"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#1E1E1E",
+    "#C9A45C"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-floral-lavender",
+   "name": "Floral Lavender",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Lavender",
+    "Mandarin"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Musk",
+    "Cedar"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#1E1E1E",
+    "#C9A45C"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-bold-love",
+   "name": "Bold Love",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Neroli",
+    "Bergamot",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Rose",
+    "Iris"
+   ],
+   "base": [
+    "Caramel",
+    "Vanilla",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#F7A8B8",
+    "#C2185B"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-floral-marshmallow",
+   "name": "Floral Marshmallow",
+   "house": "Dossier",
+   "year": null,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Neroli",
+    "Bergamot",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Rose",
+    "Iris"
+   ],
+   "base": [
+    "Caramel",
+    "Vanilla",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#F7A8B8",
+    "#C2185B"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-floret",
+   "name": "Floret",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Jasmine"
+   ],
+   "heart": [
+    "Tuberose",
+    "Rangoon Creeper"
+   ],
+   "base": [
+    "Iris"
+   ],
+   "price": 39,
+   "ml": 60,
+   "palette": [
+    "#F4C6CF",
+    "#E79AAB"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-terrestrial",
+   "name": "Terrestrial",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Woody",
+   "top": [
+    "Jasmine Sambac"
+   ],
+   "heart": [
+    "Woody Notes"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#5B2A86",
+    "#A67BD1"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-ambery-cedarwood",
+   "name": "Ambery Cedarwood",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Woody",
+   "top": [
+    "Jasmine Sambac"
+   ],
+   "heart": [
+    "Woody Notes"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#5B2A86",
+    "#A67BD1"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-desert-phantom",
+   "name": "Desert Phantom",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral Woody Musk",
+   "top": [
+    "Ambrette",
+    "Sapodilla"
+   ],
+   "heart": [
+    "Magnolia",
+    "Violet",
+    "Sandalwood"
+   ],
+   "base": [
+    "Amber",
+    "Cedar",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#E8E2D6",
+    "#C9B9A3"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-musky-violet",
+   "name": "Musky Violet",
+   "house": "Dossier",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral Woody Musk",
+   "top": [
+    "Ambrette",
+    "Sapodilla"
+   ],
+   "heart": [
+    "Magnolia",
+    "Violet",
+    "Sandalwood"
+   ],
+   "base": [
+    "Amber",
+    "Cedar",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#E8E2D6",
+    "#C9B9A3"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-white",
+   "name": "White",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Musky",
+   "top": [
+    "Aldehydes",
+    "Pink Pepper",
+    "Rose"
+   ],
+   "heart": [
+    "Peony",
+    "Violet"
+   ],
+   "base": [
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#F5F5F2",
+    "#E3E3DC"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-bohemian-water",
+   "name": "Bohemian Water",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Woody Aromatic",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Pepper",
+    "Juniper"
+   ],
+   "heart": [
+    "Incense",
+    "Pine Needles",
+    "Iris"
+   ],
+   "base": [
+    "Amber",
+    "Vanilla",
+    "Sandalwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#D9CFC1",
+    "#A89A86"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-fruity-brown-sugar",
+   "name": "Fruity Brown Sugar",
+   "house": "Dossier",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Strawberry",
+    "Raspberry",
+    "Pear"
+   ],
+   "heart": [
+    "Peony",
+    "Jasmine"
+   ],
+   "base": [
+    "Patchouli",
+    "White Musk"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#F2A7C3",
+    "#C51F5D"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-cherry-smash",
+   "name": "Cherry Smash",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Fruity Gourmand",
+   "top": [
+    "Black Cherry",
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Sandalwood",
+    "Vanilla"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#7B0F1F",
+    "#C0283A"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-ambery-cherry",
+   "name": "Ambery Cherry",
+   "house": "Dossier",
+   "year": null,
+   "gender": "unisex",
+   "family": "Fruity Gourmand",
+   "top": [
+    "Black Cherry",
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Sandalwood",
+    "Vanilla"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#7B0F1F",
+    "#C0283A"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-peach-smash",
+   "name": "Peach Smash",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Fruity Gourmand",
+   "top": [
+    "Peach",
+    "Blood Orange",
+    "Cardamom"
+   ],
+   "heart": [
+    "Rum",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Patchouli",
+    "Sandalwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#F08A4B",
+    "#B3401F"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-halo-heat",
+   "name": "Halo Heat",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Floral",
+   "top": [
+    "Bergamot",
+    "Cardamom",
+    "Pistachio"
+   ],
+   "heart": [
+    "Ylang-Ylang",
+    "Jasmine",
+    "Tuberose"
+   ],
+   "base": [
+    "Coconut",
+    "Amber",
+    "Tonka Bean"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#F7E9C8",
+    "#E3C27A"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-absolutely-fantastic",
+   "name": "Absolutely Fantastic",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Lavender",
+    "Clary Sage",
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Leather",
+    "Iris"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Cashmeran",
+    "Amber"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#E8E8E8",
+    "#9E9E9E"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-truffle",
+   "name": "Truffle",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Truffle",
+    "Blackcurrant",
+    "Ylang-Ylang"
+   ],
+   "heart": [
+    "Orchid",
+    "Spices",
+    "Fruity Notes"
+   ],
+   "base": [
+    "Patchouli",
+    "Vanilla",
+    "Incense",
+    "Sandalwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#1A0F1F",
+    "#5E2C6B"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-just-porto",
+   "name": "Just Porto",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Bergamot",
+    "Mandarin",
+    "Lemon",
+    "Lavender"
+   ],
+   "heart": [
+    "Neroli",
+    "Orange Blossom",
+    "Jasmine"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#3BA3C9",
+    "#BDE6F2"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-gourmand-vanilla",
+   "name": "Gourmand Vanilla",
+   "house": "Dossier",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Bitter Almond"
+   ],
+   "heart": [
+    "Vanilla"
+   ],
+   "base": [
+    "Sandalwood",
+    "Tonka Bean"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#F3E3C8",
+    "#D9B98A"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-girl-gone-wild",
+   "name": "Girl Gone Wild",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Osmanthus",
+    "Jasmine"
+   ],
+   "heart": [
+    "Tuberose",
+    "Rose",
+    "Narcissus"
+   ],
+   "base": [
+    "Cedar",
+    "Amber"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#5BC0BE",
+    "#1E6F6E"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-simply-another",
+   "name": "Simply Another",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Musky",
+   "top": [
+    "Pear",
+    "Apple"
+   ],
+   "heart": [
+    "Ambrette",
+    "Jasmine"
+   ],
+   "base": [
+    "Ambroxan",
+    "Musk",
+    "Moss"
+   ],
+   "price": 59,
+   "ml": 60,
+   "palette": [
+    "#EDEAE2",
+    "#C9C3B6"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-simply-noir",
+   "name": "Simply Noir",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Woody",
+   "top": [
+    "Bergamot",
+    "Fig",
+    "Bay Leaf"
+   ],
+   "heart": [
+    "Black Tea",
+    "Cedar"
+   ],
+   "base": [
+    "Vetiver",
+    "Tobacco",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#3B2A1E",
+    "#8C6A4F"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-caribbean-water",
+   "name": "Caribbean Water",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Lime",
+    "Bergamot",
+    "Coconut"
+   ],
+   "heart": [
+    "Ginger",
+    "Jasmine"
+   ],
+   "base": [
+    "Rum",
+    "Musk",
+    "Sugar Cane"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#2EC4B6",
+    "#CBF3F0"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-sovereign",
+   "name": "Sovereign",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Aquatic",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Mandarin"
+   ],
+   "heart": [
+    "Sea Salt",
+    "Iris"
+   ],
+   "base": [
+    "Musk",
+    "Woody Notes"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#D4AF37",
+    "#F3E5AB"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-senorita",
+   "name": "Señorita",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Green Apple",
+    "Lemon",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Rose",
+    "Patchouli"
+   ],
+   "base": [
+    "Peach",
+    "Sandalwood",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#7FB7C9",
+    "#DDEFF4"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-stallion",
+   "name": "Stallion",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Amber Spicy",
+   "top": [
+    "Apple",
+    "Lavender",
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Geranium",
+    "Violet",
+    "Jasmine"
+   ],
+   "base": [
+    "Vanilla",
+    "Cardamom",
+    "Pink Pepper",
+    "Sandalwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#2D3E6E",
+    "#C9A45C"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-nirvana",
+   "name": "Nirvana",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Vetiver",
+    "Juniper",
+    "Blackcurrant"
+   ],
+   "base": [
+    "Ambergris",
+    "Leather",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#E8E3D3",
+    "#A6935B"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-212",
+   "name": "212",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Musky",
+   "top": [
+    "Bergamot",
+    "Aldehydes"
+   ],
+   "heart": [
+    "Jasmine Sambac"
+   ],
+   "base": [
+    "Sandalwood",
+    "White Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#E7EEF2",
+    "#B8C7D1"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-tender-fluency-gold",
+   "name": "Tender Fluency Gold",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Juniper",
+    "Coriander",
+    "Nutmeg"
+   ],
+   "heart": [
+    "Musk"
+   ],
+   "base": [
+    "Vanilla",
+    "Amberwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#C9A45C",
+    "#F3E5AB"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-tender-fluency-silver",
+   "name": "Tender Fluency Silver",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Woody Aromatic",
+   "top": [
+    "Juniper",
+    "Coriander",
+    "Nutmeg"
+   ],
+   "heart": [
+    "Musk"
+   ],
+   "base": [
+    "Woody Notes",
+    "Amberwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#C0C0C0",
+    "#EDEDED"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-duchess-exclusif",
+   "name": "Duchess Exclusif",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Lychee",
+    "Pear",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Incense"
+   ],
+   "base": [
+    "Vanilla",
+    "Amber",
+    "Woody Notes"
+   ],
+   "price": 59,
+   "ml": 60,
+   "palette": [
+    "#C2185B",
+    "#F8BBD0"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-immense",
+   "name": "Immense",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Grapefruit",
+    "Ginger",
+    "Bergamot"
+   ],
+   "heart": [
+    "Sage",
+    "Geranium"
+   ],
+   "base": [
+    "Ambroxan",
+    "Labdanum"
+   ],
+   "price": 39,
+   "ml": 60,
+   "palette": [
+    "#9FB7C8",
+    "#E3ECF1"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-lust",
+   "name": "Lust",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Mint",
+    "Green Apple",
+    "Lemon"
+   ],
+   "heart": [
+    "Tonka Bean",
+    "Ambroxan",
+    "Geranium"
+   ],
+   "base": [
+    "Vanilla",
+    "Vetiver",
+    "Oakmoss",
+    "Cedar"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#1FA4A4",
+    "#7EE0D8"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-blue-horse",
+   "name": "Blue Horse",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Aquatic",
+   "top": [
+    "Melon",
+    "Cucumber",
+    "Mandarin"
+   ],
+   "heart": [
+    "Basil",
+    "Sage",
+    "Geranium"
+   ],
+   "base": [
+    "Musk",
+    "Suede",
+    "Woody Notes"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#1F4E8C",
+    "#8FB3E0"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-suit--tie",
+   "name": "Suit & Tie",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Violet Leaf",
+    "Coriander",
+    "Black Pepper"
+   ],
+   "heart": [
+    "Rose",
+    "Lily of the Valley"
+   ],
+   "base": [
+    "Patchouli",
+    "Vanilla",
+    "Ambergris"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#121212",
+    "#3D3D3D"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-driftwood",
+   "name": "Driftwood",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Aquatic",
+   "top": [
+    "Ambrette",
+    "Sea Salt"
+   ],
+   "heart": [
+    "Sage",
+    "Grapefruit"
+   ],
+   "base": [
+    "Seaweed",
+    "Woody Notes"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#E6E2D8",
+    "#B9B3A3"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-saxophone",
+   "name": "Saxophone",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Leather",
+   "top": [
+    "Pink Pepper",
+    "Lemon",
+    "Neroli"
+   ],
+   "heart": [
+    "Rum",
+    "Clary Sage",
+    "Vetiver"
+   ],
+   "base": [
+    "Tobacco Leaf",
+    "Vanilla"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#6B3E26",
+    "#C98B57"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-fireside-marshmallow",
+   "name": "Fireside Marshmallow",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pink Pepper",
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Chestnut",
+    "Guaiac Wood"
+   ],
+   "base": [
+    "Vanilla",
+    "Cashmeran"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#8C3B1F",
+    "#E0A060"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-suds",
+   "name": "Suds",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Musky",
+   "top": [
+    "Bergamot",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Lavender",
+    "Rose",
+    "Jasmine"
+   ],
+   "base": [
+    "Coconut",
+    "White Musk",
+    "Patchouli"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#CFE8F5",
+    "#F7FBFD"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-ha-long",
+   "name": "Ha Long",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Orange Blossom",
+    "Rose",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Tuberose"
+   ],
+   "base": [
+    "Musk",
+    "Benzoin"
+   ],
+   "price": 39,
+   "ml": 60,
+   "palette": [
+    "#F5F0E6",
+    "#2B2B2B"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-splish",
+   "name": "Splish",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Grapefruit",
+    "Bergamot",
+    "Mandarin",
+    "Juniper"
+   ],
+   "heart": [
+    "Pepper",
+    "Rosemary",
+    "Rosewood"
+   ],
+   "base": [
+    "Musk",
+    "Incense",
+    "Oakmoss"
+   ],
+   "price": 29,
+   "ml": 60,
+   "palette": [
+    "#3F7FBF",
+    "#BFD9F2"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-aquatic-lime",
+   "name": "Aquatic Lime",
+   "house": "Dossier",
+   "year": null,
+   "gender": "men",
+   "family": "Aquatic",
+   "top": [
+    "Lime",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Sea Notes",
+    "Jasmine",
+    "Rosemary"
+   ],
+   "base": [
+    "Musk",
+    "Cedar",
+    "Patchouli"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#7FA7B8",
+    "#DCE8EE"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-woody-ginger",
+   "name": "Woody Ginger",
+   "house": "Dossier",
+   "year": null,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Ginger",
+    "Mandarin",
+    "Lemon",
+    "Basil"
+   ],
+   "heart": [
+    "Tobacco Leaf",
+    "Violet Leaf",
+    "Pepper"
+   ],
+   "base": [
+    "Amber",
+    "Vetiver",
+    "Cedar",
+    "Oakmoss"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#3A2A1E",
+    "#8C6A4F"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-serene-green-tea",
+   "name": "Serene Green Tea",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Aromatic Green",
+   "top": [
+    "Matcha Tea",
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Jasmine",
+    "Orange Blossom"
+   ],
+   "base": [
+    "White Chocolate",
+    "Cedar",
+    "Moss"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#7FA36B",
+    "#D7E6C8"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-springtide",
+   "name": "Springtide",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Pear",
+    "Bergamot",
+    "Blackcurrant"
+   ],
+   "heart": [
+    "Lily of the Valley",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Musk",
+    "Ambroxan"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#F6D6E0",
+    "#C7E3C4"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-iris-femme",
+   "name": "Iris Femme",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Orange Blossom",
+    "Lemon"
+   ],
+   "heart": [
+    "Amyris",
+    "Iris"
+   ],
+   "base": [
+    "Amber",
+    "Musk"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#F4E1C1",
+    "#E2B97F"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-corsair-cologne",
+   "name": "Corsair Cologne",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Lavender",
+    "Geranium"
+   ],
+   "base": [
+    "Sandalwood",
+    "Vetiver",
+    "Ambergris"
+   ],
+   "price": 59,
+   "ml": 60,
+   "palette": [
+    "#7A8C99",
+    "#D3DCE2"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-gables",
+   "name": "Gables",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral Fruity",
+   "top": [
+    "Mandarin",
+    "Lemon"
+   ],
+   "heart": [
+    "Jasmine",
+    "Water Lily"
+   ],
+   "base": [
+    "Ambroxan",
+    "Musk",
+    "Vanilla",
+    "Oakmoss"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#2E7D32",
+    "#A5D6A7"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-brickell",
+   "name": "Brickell",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Aquatic",
+   "top": [
+    "Sea Notes",
+    "Lemon"
+   ],
+   "heart": [
+    "Seaweed",
+    "Cucumber"
+   ],
+   "base": [
+    "Musk",
+    "Moss"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#4A7DB5",
+    "#C3D8EE"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-the-scent-of-beach",
+   "name": "The Scent of Beach",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Pineapple",
+    "Bergamot",
+    "Juniper"
+   ],
+   "heart": [
+    "Blackcurrant"
+   ],
+   "base": [
+    "Cedar",
+    "Vetiver"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#1E3A6E",
+    "#8FA9D6"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-rainbow-leaves",
+   "name": "Rainbow Leaves",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Peach",
+    "Honey"
+   ],
+   "heart": [
+    "Tobacco"
+   ],
+   "base": [
+    "Musk",
+    "Woody Notes"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#B5651D",
+    "#E8B170"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-thorned-rose",
+   "name": "Thorned Rose",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral",
+   "top": [
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Rose",
+    "Turkish Rose"
+   ],
+   "base": [
+    "Patchouli",
+    "Tonka Bean"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#E8A0B4",
+    "#F8D7E0"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-simply-bergamot",
+   "name": "Simply Bergamot",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Citrus",
+   "top": [
+    "Bergamot",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Orange Blossom",
+    "Petitgrain"
+   ],
+   "base": [
+    "Musk",
+    "Vetiver",
+    "Amber"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#D7E36B",
+    "#F4F8D2"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-cafe",
+   "name": "Cafe",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Orange Blossom"
+   ],
+   "heart": [
+    "Coffee",
+    "Lavender"
+   ],
+   "base": [
+    "Vanilla",
+    "Cedar",
+    "Vetiver"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#6F4E37",
+    "#C8A27A"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-novel",
+   "name": "Novel",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Vanilla",
+   "top": [
+    "Pepper"
+   ],
+   "heart": [
+    "Cedar",
+    "Woody Notes"
+   ],
+   "base": [
+    "Vanilla"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#8B6B47",
+    "#D8C3A5"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-beach-side",
+   "name": "Beach Side",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral",
+   "top": [
+    "Bergamot",
+    "Lemon",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Ylang-Ylang",
+    "Coconut",
+    "Heliotrope"
+   ],
+   "base": [
+    "Musk",
+    "Cedar"
+   ],
+   "price": 45,
+   "ml": 60,
+   "palette": [
+    "#F2D7A6",
+    "#A8D8E8"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-farouche",
+   "name": "Farouche",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Bergamot",
+    "Pepper"
+   ],
+   "heart": [
+    "Lavender",
+    "Geranium",
+    "Elemi"
+   ],
+   "base": [
+    "Ambroxan",
+    "Cedar",
+    "Labdanum"
+   ],
+   "price": 39,
+   "ml": 60,
+   "palette": [
+    "#1B263B",
+    "#778DA9"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-aromatic-star-anise",
+   "name": "Aromatic Star Anise",
+   "house": "Dossier",
+   "year": null,
+   "gender": "men",
+   "family": "Aromatic Fougère",
+   "top": [
+    "Bergamot",
+    "Pepper"
+   ],
+   "heart": [
+    "Lavender",
+    "Geranium",
+    "Elemi"
+   ],
+   "base": [
+    "Ambroxan",
+    "Cedar",
+    "Labdanum"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#1B263B",
+    "#778DA9"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-farouche-elixir",
+   "name": "Farouche Elixir",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Amber Spicy",
+   "top": [
+    "Cinnamon",
+    "Nutmeg",
+    "Cardamom",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Lavender"
+   ],
+   "base": [
+    "Licorice",
+    "Sandalwood",
+    "Amber",
+    "Patchouli"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#0B0B0F",
+    "#2E4A7D"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-nicotianna",
+   "name": "Nicotianna",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Spicy",
+   "top": [
+    "Tobacco Leaf",
+    "Spices"
+   ],
+   "heart": [
+    "Vanilla",
+    "Cacao",
+    "Tonka Bean"
+   ],
+   "base": [
+    "Dried Fruits",
+    "Woody Notes"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#4E342E",
+    "#C8A27A"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-simply-santal",
+   "name": "Simply Santal",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Woody",
+   "top": [
+    "Cardamom",
+    "Violet"
+   ],
+   "heart": [
+    "Iris",
+    "Ambrox"
+   ],
+   "base": [
+    "Sandalwood",
+    "Cedar",
+    "Leather"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#D7C4A3",
+    "#8D7B5E"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-brick",
+   "name": "Brick",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Leather",
+   "top": [
+    "Raspberry",
+    "Saffron",
+    "Thyme"
+   ],
+   "heart": [
+    "Olibanum",
+    "Jasmine"
+   ],
+   "base": [
+    "Leather",
+    "Suede",
+    "Amber",
+    "Woody Notes"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#4A2318",
+    "#B5651D"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-agar-gold",
+   "name": "Agar Gold",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Woody Oud",
+   "top": [
+    "Rosewood",
+    "Cardamom",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Oud",
+    "Sandalwood",
+    "Vetiver"
+   ],
+   "base": [
+    "Tonka Bean",
+    "Vanilla",
+    "Amber"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#3B2A1E",
+    "#A47551"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-mohair",
+   "name": "Mohair",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Aromatic Green",
+   "top": [
+    "Lemon Verbena",
+    "Peppermint"
+   ],
+   "heart": [
+    "Violet Leaf",
+    "Iris"
+   ],
+   "base": [
+    "Ambergris",
+    "Sandalwood"
+   ],
+   "price": 39,
+   "ml": 30,
+   "palette": [
+    "#2D6A4F",
+    "#95D5B2"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "montblanc-legend",
+   "name": "Legend",
+   "house": "Montblanc",
+   "year": null,
+   "gender": "men",
+   "family": "Aromatic Green",
+   "top": [
+    "Lemon Verbena",
+    "Peppermint"
+   ],
+   "heart": [
+    "Violet Leaf",
+    "Iris"
+   ],
+   "base": [
+    "Ambergris",
+    "Sandalwood"
+   ],
+   "price": 75,
+   "ml": 100,
+   "palette": [
+    "#2D6A4F",
+    "#95D5B2"
+   ],
+   "bottle": 1,
+   "cap": "silver",
+   "dupe": true
+  },
+  {
+   "id": "alt-platinum-water",
+   "name": "Platinum Water",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Green Tea",
+    "Blackcurrant"
+   ],
+   "base": [
+    "Musk",
+    "Petitgrain",
+    "Sandalwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#C9D6DF",
+    "#52616B"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "armaf-club-de-nuit-sillage",
+   "name": "Club de Nuit Sillage",
+   "house": "Armaf",
+   "year": null,
+   "gender": "unisex",
+   "family": "Citrus Aromatic",
+   "top": [
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Green Tea",
+    "Blackcurrant"
+   ],
+   "base": [
+    "Musk",
+    "Petitgrain",
+    "Sandalwood"
+   ],
+   "price": 40,
+   "ml": 105,
+   "palette": [
+    "#C9D6DF",
+    "#52616B"
+   ],
+   "bottle": 3,
+   "cap": "silver",
+   "dupe": true
+  },
+  {
+   "id": "alt-amber-angel",
+   "name": "Amber Angel",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "unisex",
+   "family": "Gourmand",
+   "top": [
+    "Cognac"
+   ],
+   "heart": [
+    "Cinnamon",
+    "Tonka Bean",
+    "Oak"
+   ],
+   "base": [
+    "Praline",
+    "Vanilla",
+    "Sandalwood"
+   ],
+   "price": 49,
+   "ml": 60,
+   "palette": [
+    "#7A3E14",
+    "#E0A458"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "alt-duchess",
+   "name": "Duchess",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Lychee",
+    "Rhubarb",
+    "Bergamot",
+    "Nutmeg"
+   ],
+   "heart": [
+    "Turkish Rose",
+    "Peony"
+   ],
+   "base": [
+    "Vanilla",
+    "Cashmeran",
+    "Musk",
+    "Incense"
+   ],
+   "price": 59,
+   "ml": 60,
+   "palette": [
+    "#F4ACB7",
+    "#FFE5EC"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "al-haramain-amber-oud-gold-edition",
+   "name": "Amber Oud Gold Edition",
+   "house": "Al Haramain",
+   "year": null,
+   "gender": "unisex",
+   "family": "Amber Fruity",
+   "top": [
+    "Orange",
+    "Lemon",
+    "Bergamot"
+   ],
+   "heart": [
+    "Fruity Notes"
+   ],
+   "base": [
+    "White Musk",
+    "Vanilla",
+    "Amber"
+   ],
+   "price": 55,
+   "ml": 60,
+   "palette": [
+    "#F4A261",
+    "#FFE8A3"
+   ],
+   "bottle": 2,
+   "cap": "gold",
+   "dupe": true
+  },
+  {
+   "id": "alt-bleau",
+   "name": "Bleau",
+   "house": "Alt. Fragrances",
+   "year": null,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Mint",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Ginger",
+    "Nutmeg",
+    "Jasmine"
+   ],
+   "base": [
+    "Incense",
+    "Cedar",
+    "Sandalwood",
+    "Labdanum"
+   ],
+   "price": 39,
+   "ml": 60,
+   "palette": [
+    "#0A2342",
+    "#2C5784"
+   ],
+   "bottle": 1,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-citrus-ginger",
+   "name": "Citrus Ginger",
+   "house": "Dossier",
+   "year": null,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Grapefruit",
+    "Lemon",
+    "Mint",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Ginger",
+    "Nutmeg",
+    "Jasmine"
+   ],
+   "base": [
+    "Incense",
+    "Cedar",
+    "Sandalwood",
+    "Labdanum"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#0A2342",
+    "#2C5784"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  },
+  {
+   "id": "dossier-musky-oakmoss",
+   "name": "Musky Oakmoss",
+   "house": "Dossier",
+   "year": null,
+   "gender": "men",
+   "family": "Fruity Chypre",
+   "top": [
+    "Pineapple",
+    "Bergamot",
+    "Blackcurrant",
+    "Apple"
+   ],
+   "heart": [
+    "Birch",
+    "Patchouli",
+    "Jasmine",
+    "Rose"
+   ],
+   "base": [
+    "Musk",
+    "Oakmoss",
+    "Ambergris",
+    "Vanilla"
+   ],
+   "price": 49,
+   "ml": 50,
+   "palette": [
+    "#1C1C1E",
+    "#3A3A3C"
+   ],
+   "bottle": 0,
+   "cap": "black",
+   "dupe": true
+  }
+ ]
+}
