@@ -1,6 +1,6 @@
 {
- "_note": "Prices are approximate US retail; priceEst=true means a brand-level estimate. Similarity is an editorial estimate (0-100). Twins from tools/import_sources.py come from the makers' own 'inspired by' / 'impression of' listings (Oil Perfumery, Dua, Dossier, Alt. Fragrances, 2026-12-11) and only when they cost at least 10% less per ml. Every pair marked confidence=medium should be checked before release.",
- "version": 2026121102,
+ "_note": "Prices are approximate US retail; priceEst=true means a brand-level estimate. confidence=high pairs have our own similarity estimate (0-100). confidence=maker: the maker's listing names the original (Oil Perfumery, Dua, Dossier, Alt. Fragrances, 2026-12-11), no score. confidence=medium: similar style, unverified, no score.",
+ "version": 2026121103,
  "fragrances": [
   {
    "id": "creed-aventus",
@@ -50,33 +50,28 @@
     },
     {
      "id": "dossier-musky-oakmoss",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-drowning-in-citron-wood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-citron-wood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-poseidons-citron-wood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-aventus",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "alharamain-laventure",
@@ -86,7 +81,6 @@
     },
     {
      "id": "montblanc-explorer",
-     "similarity": 72,
      "verdict": "A designer alternative: woodier, less fruity, easy to find.",
      "confidence": "medium"
     }
@@ -144,15 +138,13 @@
     },
     {
      "id": "alhambra-baroque-rouge",
-     "similarity": 82,
      "verdict": "Bright saffron-amber glow, very close on skin.",
      "confidence": "medium"
     },
     {
      "id": "dossier-ambery-saffron",
-     "similarity": 80,
      "verdict": "Faithful airy version, softer projection.",
-     "confidence": "medium"
+     "confidence": "maker"
     },
     {
      "id": "zara-red-temptation",
@@ -162,8 +154,12 @@
     },
     {
      "id": "oil-perfumery-baccarat-rouge-540",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
+    },
+    {
+     "id": "ariana-cloud",
+     "verdict": "Often compared to this scent for its airy sweetness.",
      "confidence": "medium"
     }
    ],
@@ -216,21 +212,18 @@
     },
     {
      "id": "alt-amber-angel",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "alhambra-kismet-angel",
-     "similarity": 78,
      "verdict": "Cognac and praline, a bit sweeter and lighter.",
      "confidence": "medium"
     },
     {
      "id": "dua-angelic-elixir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Benoist Lapouza",
@@ -275,27 +268,23 @@
    "dupes": [
     {
      "id": "alt-nicotianna",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "alhambra-tobacco-touch",
-     "similarity": 80,
      "verdict": "Same honeyed tobacco, slightly thinner.",
      "confidence": "medium"
     },
     {
      "id": "dossier-powdery-tobacco",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-tobacco-vanille",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "zara-rich-warm-addictive",
@@ -352,9 +341,8 @@
     },
     {
      "id": "alt-simply-santal",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Frank Voelkl",
@@ -406,7 +394,6 @@
     },
     {
      "id": "armaf-odyssey-mandarin-sky",
-     "similarity": 70,
      "verdict": "Same sweet family, more orange and caramel.",
      "confidence": "medium"
     }
@@ -458,13 +445,11 @@
    "dupes": [
     {
      "id": "afnan-9pm",
-     "similarity": 66,
      "verdict": "Sweeter, fruitier take on the same lavender-vanilla idea.",
      "confidence": "medium"
     },
     {
      "id": "armaf-odyssey-mandarin-sky",
-     "similarity": 58,
      "verdict": "Shares the warm vanilla base, more citrus.",
      "confidence": "medium"
     }
@@ -519,15 +504,13 @@
     },
     {
      "id": "alt-farouche-elixir",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-sauvage-elixir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "François Demachy",
@@ -570,9 +553,8 @@
    "dupes": [
     {
      "id": "alt-platinum-water",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "armaf-cdn-milestone",
@@ -582,21 +564,18 @@
     },
     {
      "id": "armaf-club-de-nuit-sillage",
-     "similarity": 78,
      "verdict": "A popular clone. Close on first spray, drifts a little in the dry down.",
      "confidence": "medium"
     },
     {
      "id": "dossier-musky-green-tea",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-silver-mountain-water",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Olivier Creed",
@@ -638,9 +617,8 @@
    "dupes": [
     {
      "id": "alt-mohair",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "armaf-tres-nuit",
@@ -650,13 +628,11 @@
     },
     {
      "id": "oil-perfumery-green-irish-tweed",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "montblanc-legend",
-     "similarity": 70,
      "verdict": "A designer alternative: same fresh mood, its own character.",
      "confidence": "medium"
     }
@@ -704,13 +680,11 @@
    "dupes": [
     {
      "id": "oil-perfumery-y-eau-de-parfum",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "lattafa-fakhar-black",
-     "similarity": 72,
      "verdict": "Same apple-sage freshness, simpler dry down.",
      "confidence": "medium"
     }
@@ -759,19 +733,16 @@
    "dupes": [
     {
      "id": "alt-bleau",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-citrus-ginger",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "armaf-cdn-iconic",
-     "similarity": 75,
      "verdict": "Citrus-incense blue scent, louder and longer.",
      "confidence": "medium"
     }
@@ -815,19 +786,16 @@
    "dupes": [
     {
      "id": "alhambra-jean-lowe-ombre",
-     "similarity": 82,
      "verdict": "Soft leather and cardamom, a very close match.",
      "confidence": "medium"
     },
     {
      "id": "alt-shadow-leather",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "zara-vibrant-leather",
-     "similarity": 72,
      "verdict": "Soft suede leather, lighter and cheaper.",
      "confidence": "medium"
     }
@@ -876,13 +844,11 @@
    "dupes": [
     {
      "id": "alt-duchess",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "alhambra-delilah",
-     "similarity": 80,
      "verdict": "Pink lychee-rose twin with a softer finish.",
      "confidence": "medium"
     }
@@ -932,9 +898,8 @@
     },
     {
      "id": "oil-perfumery-oud-for-greatness",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "about": "Saffron and nutmeg over a dark agarwood heart. A bold, long-lasting oud that fills a room.",
@@ -1573,21 +1538,18 @@
    "dupes": [
     {
      "id": "alhambra-toscano-leather",
-     "similarity": 80,
      "verdict": "Same raspberry-leather punch, a little less depth.",
      "confidence": "medium"
     },
     {
      "id": "alt-brick",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-tuscan-leather",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "cap": "gold",
@@ -1631,21 +1593,18 @@
    "dupes": [
     {
      "id": "alt-agar-gold",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-fougere-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-woody-oud",
-     "similarity": 72,
      "verdict": "Soft spicy oud, lighter and less refined.",
-     "confidence": "medium"
+     "confidence": "maker"
     }
    ],
    "cap": "wood",
@@ -1688,19 +1647,16 @@
    "dupes": [
     {
      "id": "alhambra-philos-pura",
-     "similarity": 80,
      "verdict": "Juicy fruit-musk twin, slightly sweeter.",
      "confidence": "medium"
     },
     {
      "id": "alt-pure-aura",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "al-haramain-amber-oud-gold-edition",
-     "similarity": 78,
      "verdict": "A popular clone. Close on first spray, drifts a little in the dry down.",
      "confidence": "medium"
     }
@@ -1748,19 +1704,16 @@
    "dupes": [
     {
      "id": "alt-farouche",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-aromatic-star-anise",
-     "similarity": 79,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "alhambra-salvo",
-     "similarity": 78,
      "verdict": "Fresh peppery ambroxan, close in the first hours.",
      "confidence": "medium"
     }
@@ -2069,21 +2022,18 @@
    "dupes": [
     {
      "id": "alt-fleur-noire",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-ambery-vanilla",
-     "similarity": 80,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-black-opium",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "trending": true
@@ -2127,15 +2077,13 @@
    "dupes": [
     {
      "id": "alt-stiletto",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-fruity-almond",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Louise Turner",
@@ -2181,21 +2129,18 @@
    "dupes": [
     {
      "id": "alt-lamour",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-fruity-jasmine",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-jadore",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Calice Becker"
@@ -2241,21 +2186,18 @@
    "dupes": [
     {
      "id": "alt-bella-vita",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-gourmand-orange-blossom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-la-vie-est-belle",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Olivier Polge, Dominique Ropion, Anne Flipo",
@@ -2301,19 +2243,16 @@
    "dupes": [
     {
      "id": "alt-mistress",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-woody-oakmoss",
-     "similarity": 79,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "armaf-club-de-nuit-women",
-     "similarity": 76,
      "verdict": "A popular clone. Close on first spray, drifts a little in the dry down.",
      "confidence": "medium"
     }
@@ -2358,15 +2297,13 @@
    "dupes": [
     {
      "id": "alt-fortuna",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-floral-grapefruit",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Jacques Polge"
@@ -2410,15 +2347,13 @@
    "dupes": [
     {
      "id": "alt-alt-5",
-     "similarity": 78,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-floral-aldehydes",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Ernest Beaux"
@@ -2460,9 +2395,8 @@
    "dupes": [
     {
      "id": "alt-elle",
-     "similarity": 78,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Olivier Polge"
@@ -2507,27 +2441,23 @@
    "dupes": [
     {
      "id": "alt-petal-explosion",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-gourmand-white-flowers",
-     "similarity": 79,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-gourmand-white-flowers-extreme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-flowerbomb",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -2571,21 +2501,18 @@
    "dupes": [
     {
      "id": "alt-splash",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-citrus-green-apple",
-     "similarity": 80,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-citrus-marine",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Olivier Cresp",
@@ -2629,21 +2556,18 @@
    "dupes": [
     {
      "id": "alt-liberty",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-floral-lavender",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-libre",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Anne Flipo, Carlos Benaïm",
@@ -2690,15 +2614,13 @@
    "dupes": [
     {
      "id": "alt-bold-love",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-floral-marshmallow",
-     "similarity": 80,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Calice Becker"
@@ -2736,9 +2658,8 @@
    "dupes": [
     {
      "id": "alt-floret",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Alberto Morillas"
@@ -2778,21 +2699,18 @@
    "dupes": [
     {
      "id": "alt-terrestrial",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-ambery-cedarwood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-alien",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Dominique Ropion, Laurent Bruyère"
@@ -2835,15 +2753,13 @@
    "dupes": [
     {
      "id": "alt-desert-phantom",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-musky-violet",
-     "similarity": 79,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Jérôme Epinette"
@@ -2886,15 +2802,13 @@
    "dupes": [
     {
      "id": "alt-white",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-blanche",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Jérôme Epinette"
@@ -2940,9 +2854,8 @@
    "dupes": [
     {
      "id": "alt-bohemian-water",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Jérôme Epinette"
@@ -2984,15 +2897,13 @@
    "dupes": [
     {
      "id": "dossier-fruity-brown-sugar",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-mon-paris",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -3035,27 +2946,23 @@
    "dupes": [
     {
      "id": "alt-cherry-smash",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-ambery-cherry",
-     "similarity": 80,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-popped-cherry",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-lost-cherry",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Louise Turner",
@@ -3100,15 +3007,13 @@
    "dupes": [
     {
      "id": "alt-peach-smash",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-bitter-peach",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -3151,21 +3056,18 @@
    "dupes": [
     {
      "id": "alt-halo-heat",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-powdery-coconut",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-soleil-blanc",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -3208,9 +3110,8 @@
    "dupes": [
     {
      "id": "alt-absolutely-fantastic",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -3255,21 +3156,18 @@
    "dupes": [
     {
      "id": "alt-truffle",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-spicy-orchid",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-black-orchid",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "David Apel, Pierre Négrin"
@@ -3314,21 +3212,18 @@
    "dupes": [
     {
      "id": "alt-just-porto",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-citrus-neroli",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-neroli-portofino",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Rodrigo Flores-Roux"
@@ -3369,9 +3264,8 @@
    "dupes": [
     {
      "id": "dossier-gourmand-vanilla",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "trending": true
@@ -3413,15 +3307,13 @@
    "dupes": [
     {
      "id": "alt-girl-gone-wild",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-good-girl-gone-bad",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Alberto Morillas"
@@ -3464,9 +3356,8 @@
    "dupes": [
     {
      "id": "alt-simply-another",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Nathalie Feisthauer"
@@ -3510,21 +3401,18 @@
    "dupes": [
     {
      "id": "alt-simply-noir",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-citrus-tea",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-the-noir-29",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Frank Voelkl"
@@ -3567,15 +3455,13 @@
    "dupes": [
     {
      "id": "alt-caribbean-water",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-virgin-island-water",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Olivier Creed"
@@ -3618,15 +3504,13 @@
    "dupes": [
     {
      "id": "alt-sovereign",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-millesime-imperial",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Olivier Creed"
@@ -3669,15 +3553,13 @@
    "dupes": [
     {
      "id": "alt-senorita",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-aventus-for-her",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -3724,21 +3606,18 @@
    "dupes": [
     {
      "id": "alt-stallion",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-killer-royal-chariots-instinct",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-layton",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Hamid Merati-Kashani",
@@ -3784,15 +3663,13 @@
    "dupes": [
     {
      "id": "alt-nirvana",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-elysium-pour-homme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Roja Dove"
@@ -3832,9 +3709,8 @@
    "dupes": [
     {
      "id": "alt-212",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Francis Kurkdjian"
@@ -3876,9 +3752,8 @@
    "dupes": [
     {
      "id": "alt-tender-fluency-gold",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Francis Kurkdjian"
@@ -3919,9 +3794,8 @@
    "dupes": [
     {
      "id": "alt-tender-fluency-silver",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Francis Kurkdjian"
@@ -3965,9 +3839,8 @@
    "dupes": [
     {
      "id": "alt-duchess-exclusif",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Quentin Bisch"
@@ -4009,21 +3882,18 @@
    "dupes": [
     {
      "id": "alt-immense",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-aromatic-ginger",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-limmensite",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Jacques Cavallier Belletrud"
@@ -4070,15 +3940,13 @@
    "dupes": [
     {
      "id": "alt-lust",
-     "similarity": 82,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-ambery-mint",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Aurélien Guichard",
@@ -4124,15 +3992,13 @@
    "dupes": [
     {
      "id": "alt-blue-horse",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-aromatic-watermelon",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4175,15 +4041,13 @@
    "dupes": [
     {
      "id": "alt-suit--tie",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-tuxedo",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4224,21 +4088,18 @@
    "dupes": [
     {
      "id": "alt-driftwood",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-woody-sage",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-wood-sage-sea-salt",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Christine Nagel"
@@ -4282,21 +4143,18 @@
    "dupes": [
     {
      "id": "alt-saxophone",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-woody-tobacco",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-jazz",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Alienor Massenet"
@@ -4338,27 +4196,23 @@
    "dupes": [
     {
      "id": "alt-fireside-marshmallow",
-     "similarity": 81,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-fluffy-marshmallows-by-duas-fireplace",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-duas-fireplace",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-blackberry-brandy-by-the-fireplace",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Marie Salamagne",
@@ -4404,15 +4258,13 @@
    "dupes": [
     {
      "id": "alt-suds",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-bubble-bath",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4452,9 +4304,8 @@
    "dupes": [
     {
      "id": "alt-ha-long",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Fabrice Pellegrin"
@@ -4499,9 +4350,8 @@
    "dupes": [
     {
      "id": "alt-splish",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Alberto Morillas"
@@ -4547,9 +4397,8 @@
    "dupes": [
     {
      "id": "dossier-aquatic-lime",
-     "similarity": 80,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Alberto Morillas"
@@ -4594,9 +4443,8 @@
    "dupes": [
     {
      "id": "dossier-woody-ginger",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4638,15 +4486,13 @@
    "dupes": [
     {
      "id": "alt-serene-green-tea",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-matcha-meditation",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4688,9 +4534,8 @@
    "dupes": [
     {
      "id": "alt-springtide",
-     "similarity": 78,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4730,15 +4575,13 @@
    "dupes": [
     {
      "id": "alt-iris-femme",
-     "similarity": 78,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-amyris-femme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ],
    "perfumer": "Francis Kurkdjian"
@@ -4781,9 +4624,8 @@
    "dupes": [
     {
      "id": "alt-corsair-cologne",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4825,9 +4667,8 @@
    "dupes": [
     {
      "id": "alt-gables",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4867,9 +4708,8 @@
    "dupes": [
     {
      "id": "alt-brickell",
-     "similarity": 78,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4910,9 +4750,8 @@
    "dupes": [
     {
      "id": "alt-the-scent-of-beach",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4952,9 +4791,8 @@
    "dupes": [
     {
      "id": "alt-rainbow-leaves",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -4993,15 +4831,13 @@
    "dupes": [
     {
      "id": "alt-thorned-rose",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-rose-prick",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -5043,9 +4879,8 @@
    "dupes": [
     {
      "id": "alt-simply-bergamot",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -5086,15 +4921,13 @@
    "dupes": [
     {
      "id": "alt-cafe",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-caffeine-break",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -5132,15 +4965,13 @@
    "dupes": [
     {
      "id": "alt-novel",
-     "similarity": 78,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-echoes-between-pages",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -5181,21 +5012,18 @@
    "dupes": [
     {
      "id": "alt-beach-side",
-     "similarity": 79,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-aquatic-coconut",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-beach-walk",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10170,21 +9998,18 @@
    "dupes": [
     {
      "id": "oil-perfumery-aventus-cologne",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-fresh-gift-set-for-him",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-poseidons-cologne",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10329,15 +10154,13 @@
    "dupes": [
     {
      "id": "alt-espresso-petals",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-cafe-rose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10441,15 +10264,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-miss-dior-blooming-bouquet",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-citrus-peony",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10543,15 +10364,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-mimosa-cardamom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-spicy-mimosa",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10643,15 +10462,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-peony-blush-suede",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-floral-berries",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10744,15 +10561,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-raspberry-ripple",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-creamy-raspberry-swirl",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10838,15 +10653,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-sandalwood-spiced-apricot",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-spiced-apricot-santal",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -10941,15 +10754,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-absolu-aventus",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-poseidons-absolu-elixir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11055,15 +10866,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-acqua-fiorentina",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-florence-belle",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11168,15 +10977,13 @@
    "dupes": [
     {
      "id": "alt-melodia",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-carmina",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11288,15 +11095,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-eladaria",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-rose-paradise",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11406,15 +11211,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-fragaria",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-sun-kissed-zesty-berry",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11514,15 +11317,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-royal-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-king-of-oudhania",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11619,15 +11420,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-royal-princess-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-her-majestys-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11725,15 +11524,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-sublime-vanille",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-vanille-lumiere",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11838,15 +11635,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-angels-share-on-the-rocks",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-icy-angelic-elixir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -11962,15 +11757,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-lhomme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-woody-basil",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12072,15 +11865,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-libre-leau-nue",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-liberated-veil-of-skin",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12171,15 +11962,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-la-tulipe",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-tulips-in-bloom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12267,15 +12056,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-open-sky",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-high-skies",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12366,15 +12153,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-of-no-mans-land-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-a-landless-rose-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12478,15 +12263,13 @@
    "dupes": [
     {
      "id": "alt-silverine",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-pegasus",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12591,15 +12374,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-alien-extraintense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-alienated-extra-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12708,15 +12489,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-angel",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dossier-gourmand-patchouli",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12833,15 +12612,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-angel-elixir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-fairy-potion",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -12938,15 +12715,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-nomade-lumiere-degypte",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-wander-light-of-egypt",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13039,15 +12814,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-from-the-garden",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-gardening-ritual",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13139,15 +12912,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-la-vie-est-belle-vanille-nude",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-life-is-beautiful-bare-vanilla",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13246,15 +13017,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-terre-dhermes-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-molten-strength",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13357,15 +13126,13 @@
    "dupes": [
     {
      "id": "alt-terrain",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "oil-perfumery-terre-dhermes",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13462,15 +13229,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-cant-get-enough",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-rose-petal-rush",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13571,15 +13336,13 @@
    "dupes": [
     {
      "id": "oil-perfumery-paragon",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     },
     {
      "id": "dua-energy-flow",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13691,9 +13454,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-arabian-wood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13764,9 +13526,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-azure-lime",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13830,9 +13591,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-beau-de-jour",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13907,9 +13667,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bois-pacifique",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -13984,9 +13743,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-champaca-absolute",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14056,9 +13814,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-cherry-smoke",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14134,9 +13891,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-costa-azzurra",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14209,9 +13965,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-costa-azzurra-parfum",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14280,9 +14035,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-ebene-fume",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14353,9 +14107,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-electric-cherry",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14427,9 +14180,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-f-fabulous",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14497,9 +14249,8 @@
    "dupes": [
     {
      "id": "dua-forbidden-fig",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14570,9 +14321,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-fleur-de-portofino",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14650,9 +14400,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-grey-vetiver",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14729,9 +14478,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-italian-cypress",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14811,9 +14559,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-jasmin-rouge",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14893,9 +14640,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-lavender-extreme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -14974,9 +14720,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-mandarino-di-amalfi",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15059,9 +14804,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-metallique",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15136,9 +14880,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-neroli-portofino-acqua",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15213,9 +14956,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-neroli-portofino-forte",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15297,9 +15039,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-noir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15382,9 +15123,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-noir-extreme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15460,9 +15200,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-noir-de-noir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15533,9 +15272,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-orchid-soleil",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15610,9 +15348,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-oud-voyager",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15689,9 +15426,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-plum-japonais",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15766,9 +15502,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-exposed",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15840,9 +15575,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-damalfi",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15906,9 +15640,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-de-chine",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -15971,9 +15704,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-de-russie",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16047,9 +15779,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-sahara-noir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16131,9 +15862,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-santal-blush",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16215,9 +15945,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-shanghai-lily",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16298,9 +16027,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-soleil-brulant",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16378,9 +16106,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-soleil-neige",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16459,9 +16186,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-soleil-de-feu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16536,9 +16262,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-tobacco-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16614,9 +16339,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-tubereuse-nue",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16695,9 +16419,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-tuscan-leather-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16769,9 +16492,8 @@
    "dupes": [
     {
      "id": "dua-city-noir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16847,9 +16569,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-vanille-fatale",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -16935,9 +16656,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-velvet-orchid",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17022,9 +16742,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-venetian-bergamot",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17103,9 +16822,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-violet-blonde",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17181,9 +16899,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-white-patchouli",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17260,9 +16977,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-white-suede",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17333,9 +17049,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bois-talisman",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17408,9 +17123,8 @@
    "dupes": [
     {
      "id": "dua-silver-wood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17482,9 +17196,8 @@
    "dupes": [
     {
      "id": "dua-silver-wood-esprit",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17553,9 +17266,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-dior-addict",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17627,9 +17339,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-dior-homme-sport",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17704,9 +17415,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-diorissimo",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17787,9 +17497,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-fahrenheit",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17865,9 +17574,8 @@
    "dupes": [
     {
      "id": "dua-celsius-zero",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -17939,9 +17647,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-feve-delicieuse",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18013,9 +17720,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-gris-dior-esprit-de-parfum",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18081,9 +17787,8 @@
    "dupes": [
     {
      "id": "dua-uplifted-pear",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18151,9 +17856,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-holy-peony",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18231,9 +17935,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-hypnotic-poison",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18306,9 +18009,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-jadore-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18372,9 +18074,8 @@
    "dupes": [
     {
      "id": "dua-bellezza-water",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18445,9 +18146,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-joy",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18520,9 +18220,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-midnight-poison",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18591,9 +18290,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-miss-dior-absolutely-blooming",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18670,9 +18368,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-miss-dior-cherie",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18747,9 +18444,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-miss-dior-edp-2017",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18814,9 +18510,8 @@
    "dupes": [
     {
      "id": "dua-miss-essence",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18883,9 +18578,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-miss-dior-le-parfum",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -18954,9 +18648,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-miss-dior-rose-nroses",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19022,9 +18715,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-oud-ispahan",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19095,9 +18787,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-poison-girl",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19172,9 +18863,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-pure-poison",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19245,9 +18935,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-kabuki",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19316,9 +19005,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rouge-trafalgar",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19393,9 +19081,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-vanilla-diorama",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19465,9 +19152,8 @@
    "dupes": [
     {
      "id": "dossier-aquatic-peony",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19534,9 +19220,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-diamonds-rose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19605,9 +19290,8 @@
    "dupes": [
     {
      "id": "dua-stronger-with-dua-absolutely",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19676,9 +19360,8 @@
    "dupes": [
     {
      "id": "dossier-fruity-neroli",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19748,9 +19431,8 @@
    "dupes": [
     {
      "id": "dua-as-i-wish-nectar",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19820,9 +19502,8 @@
    "dupes": [
     {
      "id": "dossier-woody-freesia",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19893,9 +19574,8 @@
    "dupes": [
     {
      "id": "dua-passionate-musky-red",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -19962,9 +19642,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-basil-neroli",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20030,9 +19709,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-beach-blossom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20097,9 +19775,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-blackberry-bay",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20168,9 +19845,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-dark-amber-ginger-lily",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20246,9 +19922,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-earl-grey-cucumber",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20322,9 +19997,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-english-pear-freesia",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20394,9 +20068,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-frangipani-flower",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20460,9 +20133,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-honey-suckle-davana",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20525,9 +20197,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-iris-white-musk-cologne-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20591,9 +20262,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-jasmine-sambac-marigold",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20664,9 +20334,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-lime-basil-mandarin",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20738,9 +20407,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-myrrh-tonka",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20803,9 +20471,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-nutmeg-ginger",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20866,9 +20533,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-orange-blossom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -20932,9 +20598,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-orris-sandalwood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21007,9 +20672,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-pomegranate-noir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21083,9 +20747,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-poppy-barley",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21151,9 +20814,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-red-roses",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21221,9 +20883,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-sorrel-lemon-thyme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21289,9 +20950,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-taif-rose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21352,9 +21012,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-velvet-rose-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21419,9 +21078,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-wild-bluebell",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21489,9 +21147,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-wild-strawberry-parsley",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21559,9 +21216,8 @@
    "dupes": [
     {
      "id": "dua-gregorian-mansion",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21637,9 +21293,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-erolfa",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21715,9 +21370,8 @@
    "dupes": [
     {
      "id": "dua-blossom-reverie",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21785,9 +21439,8 @@
    "dupes": [
     {
      "id": "dua-everest",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21857,9 +21510,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-jardin-damalfi",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -21931,9 +21583,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-love-in-black",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22001,9 +21652,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-love-in-white",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22073,9 +21723,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-original-vetiver",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22151,9 +21800,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-pure-white-cologne",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22226,9 +21874,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-royal-mayfair",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22296,9 +21943,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-royal-water",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22370,9 +22016,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-spice-and-wood",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22445,9 +22090,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-spring-flower",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22517,9 +22161,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-vetiver-geranium",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22591,9 +22234,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-viking",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22658,9 +22300,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-white-amber",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22722,9 +22363,8 @@
    "dupes": [
     {
      "id": "dua-vetiver-trails",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22797,9 +22437,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-wind-flowers",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22873,9 +22512,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-after-sunset",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -22943,9 +22581,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-amber-oud",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23017,9 +22654,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-angels-share-paradis",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23093,9 +22729,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-born-to-be-unforgettable",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23164,9 +22799,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-cant-stop-loving-you",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23233,9 +22867,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-do-it-for-love",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23309,9 +22942,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-forbidden-games",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23386,9 +23018,8 @@
    "dupes": [
     {
      "id": "dua-taboo-games-2026",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23456,9 +23087,8 @@
    "dupes": [
     {
      "id": "dua-peach-majesty",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23527,9 +23157,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-kissing-burns",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23598,9 +23227,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-lheure-verte",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23675,9 +23303,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-liaisons-dangereuses",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23759,9 +23386,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-love-and-tears",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23845,9 +23471,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-love-by-kilian-dont-be-shy",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -23927,9 +23552,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-moonlight-in-heaven",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24008,9 +23632,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-playing-with-the-devil",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24089,9 +23712,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-princess",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24168,9 +23790,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rolling-in-love",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24247,9 +23868,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-straight-to-heaven",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24326,9 +23946,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-sunkissed-goddess",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24402,9 +24021,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-vodka-on-the-rocks",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24479,9 +24097,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-woman-in-gold",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24552,9 +24169,8 @@
    "dupes": [
     {
      "id": "dua-atelier-santal",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24623,9 +24239,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-babycat",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24698,9 +24313,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-black-opium-glitter",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24771,9 +24385,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-black-opium-nuit-blanche",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24845,9 +24458,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-black-opium-over-red",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24921,9 +24533,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-jumpsuit-vibrant-magnolia",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -24996,9 +24607,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-lhomme-libre",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25069,9 +24679,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-la-nuit-de-lhomme-lintense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25146,9 +24755,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-libre-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25223,9 +24831,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-libre-labsolu-platine",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25298,9 +24905,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-libre-vanille-couture",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25369,9 +24975,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-myslf",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25441,9 +25046,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-mon-paris-couture",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25524,9 +25128,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-mon-paris-intensement",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25605,9 +25208,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-muse-inspiring-ink",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25671,9 +25273,8 @@
    "dupes": [
     {
      "id": "dua-d-iced-cologne",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25739,9 +25340,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-angelique-noire",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25811,9 +25411,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-aqua-allegoria-coconut-fizz",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25882,9 +25481,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-aqua-allegoria-rosa-verde",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -25958,9 +25556,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bal-dafrique-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26033,9 +25630,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bibliotheque",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26104,9 +25700,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-black-saffron",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26178,9 +25773,8 @@
    "dupes": [
     {
      "id": "dua-darkside-of-saffron-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26253,9 +25847,8 @@
    "dupes": [
     {
      "id": "dua-white-beauty-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26330,9 +25923,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bois-obscur",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26406,9 +25998,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bosca-vanilla",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26471,9 +26062,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-cotton-poplin",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26536,9 +26126,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-flowerhead",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26607,9 +26196,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-habit-rouge-spirit",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26682,9 +26270,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-lhomme-ideale",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26758,9 +26345,8 @@
    "dupes": [
     {
      "id": "dua-his-ideal-private-platinum",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26826,9 +26412,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-mixed-emotions",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26894,9 +26479,8 @@
    "dupes": [
     {
      "id": "dua-mojave-sand-absolu",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -26967,9 +26551,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-mon-guerlain",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27043,9 +26626,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-mumbai-noise",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27115,9 +26697,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-oud-immortel",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27188,9 +26769,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-peche-mirage",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27262,9 +26842,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-pulp",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27339,9 +26918,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rouge-chaotique",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27425,9 +27003,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-samsara",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27509,9 +27086,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-spiritueuse-double-vanille",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27580,9 +27156,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-sundazed",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27646,9 +27221,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-super-cedar",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27717,9 +27291,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-tobacco-honey",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27788,9 +27361,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-young-rose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27864,9 +27436,8 @@
    "dupes": [
     {
      "id": "dua-dubai-blend-1",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -27946,9 +27517,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-1861-naxos",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28020,9 +27590,8 @@
    "dupes": [
     {
      "id": "dua-dubai-blend-2",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28095,9 +27664,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-alexandria-ii",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28169,9 +27737,8 @@
    "dupes": [
     {
      "id": "dua-navigate-the-sky",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28243,9 +27810,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-casamorati-1888-lira",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28320,9 +27886,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-casamorati-bouquet-ideale",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28400,9 +27965,8 @@
    "dupes": [
     {
      "id": "dua-starfall-amber",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28482,9 +28046,8 @@
    "dupes": [
     {
      "id": "dua-starlit-vanilla",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28555,9 +28118,8 @@
    "dupes": [
     {
      "id": "dua-arte-masculina-anniversary",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28626,9 +28188,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-italica-2021",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28702,9 +28263,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-la-capitale",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28783,9 +28343,8 @@
    "dupes": [
     {
      "id": "dua-italian-opera-femme",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28863,9 +28422,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-louis-xv-1722",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -28945,9 +28503,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-louis-xv-1722-rose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29025,9 +28582,8 @@
    "dupes": [
     {
      "id": "dua-fortune",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29105,9 +28661,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-p-13",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29185,9 +28740,8 @@
    "dupes": [
     {
      "id": "dua-turin-21",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29257,9 +28811,8 @@
    "dupes": [
     {
      "id": "dua-whitescape",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29332,9 +28885,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-althair",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29408,9 +28960,8 @@
    "dupes": [
     {
      "id": "dua-goddess-of-wisdom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29474,9 +29025,8 @@
    "dupes": [
     {
      "id": "dua-rome-in-extradose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29541,9 +29091,8 @@
    "dupes": [
     {
      "id": "dua-heart-of-rome-pink",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29609,9 +29158,8 @@
    "dupes": [
     {
      "id": "dua-heart-of-rome-gold",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29678,9 +29226,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-carlisle",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29748,9 +29295,8 @@
    "dupes": [
     {
      "id": "dua-citrus-spice-elixir",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29820,9 +29366,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-cassili",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29894,9 +29439,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-castley",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -29961,9 +29505,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-donna-born-in-roma-extradose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30024,9 +29567,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-donna-born-in-roma-green-stravaganza",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30086,9 +29628,8 @@
    "dupes": [
     {
      "id": "dua-heart-of-rome-purple-melancholia",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30155,9 +29696,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-donna-born-in-roma",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30224,9 +29764,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-donna-born-in-roma-coral-fantasy",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30292,9 +29831,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-donna-born-in-roma-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30361,9 +29899,8 @@
    "dupes": [
     {
      "id": "dua-heart-of-rome-ivory",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30432,9 +29969,8 @@
    "dupes": [
     {
      "id": "dua-dragon-strength",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30507,9 +30043,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-hamdani",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30585,9 +30120,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-herod",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30662,9 +30196,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-meliora",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30733,9 +30266,8 @@
    "dupes": [
     {
      "id": "dua-absolute-black-oud-essence",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30805,9 +30337,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-notte-doro",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30881,9 +30412,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-oajan",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -30957,9 +30487,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-oriana",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31036,9 +30565,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-percival",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31116,9 +30644,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-safanad",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31194,9 +30721,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-sogno-in-rosso",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31273,9 +30799,8 @@
    "dupes": [
     {
      "id": "dua-rome-in-coral-fantasy",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31348,9 +30873,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-uomo-born-in-roma-extradose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31415,9 +30939,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-uomo-born-in-roma-green-stravaganza",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31484,9 +31007,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-uomo-born-in-roma",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31563,9 +31085,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-valaya",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31641,9 +31162,8 @@
    "dupes": [
     {
      "id": "dua-valiant-soul",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31712,9 +31232,8 @@
    "dupes": [
     {
      "id": "dua-his-loyalty",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31778,9 +31297,8 @@
    "dupes": [
     {
      "id": "dua-he-loves-sky-blue-capri",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31845,9 +31363,8 @@
    "dupes": [
     {
      "id": "dua-miss-loyalty-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31917,9 +31434,8 @@
    "dupes": [
     {
      "id": "dua-1-and-only-parfum",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -31990,9 +31506,8 @@
    "dupes": [
     {
      "id": "dua-pineapple-express-classic-pineapple-edition",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32055,9 +31570,8 @@
    "dupes": [
     {
      "id": "dua-your-loyalty-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32131,9 +31645,8 @@
    "dupes": [
     {
      "id": "dua-the-blue-jeanz",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32211,9 +31724,8 @@
    "dupes": [
     {
      "id": "dossier-fruity-magnolia",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32285,9 +31797,8 @@
    "dupes": [
     {
      "id": "dua-greatness-beyond-the-sky",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32356,9 +31867,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-bamboo",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32437,9 +31947,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-envy-for-men",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32519,9 +32028,8 @@
    "dupes": [
     {
      "id": "dua-charming-gardenia-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32594,9 +32102,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-flora-gorgeous-jasmine",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32668,9 +32175,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-flora-gorgeous-magnolia",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32735,9 +32241,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-gucci-bloom",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32806,9 +32311,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-gucci-bloom-profumo-di-fiori",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32882,9 +32386,8 @@
    "dupes": [
     {
      "id": "alt-innocent",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -32951,9 +32454,8 @@
    "dupes": [
     {
      "id": "dua-angelic-man",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33025,9 +32527,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-a-men-pure-malt",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33105,9 +32606,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-a-men-ultra-zest",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33181,9 +32681,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-alien-goddess",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33253,9 +32752,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-alien-hypersense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33324,9 +32822,8 @@
    "dupes": [
     {
      "id": "dua-alienated-pulp",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33387,9 +32884,8 @@
    "dupes": [
     {
      "id": "dua-fearless-amber",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33448,9 +32944,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-angel-stellar",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33516,9 +33011,8 @@
    "dupes": [
     {
      "id": "dua-flowers-of-ash",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33590,9 +33084,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-aura",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33658,9 +33151,8 @@
    "dupes": [
     {
      "id": "dua-smoky-cedar",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33719,9 +33211,8 @@
    "dupes": [
     {
      "id": "dua-smoky-cedar-intense",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33787,9 +33278,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-eau-de-parfum-chloe",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33858,9 +33348,8 @@
    "dupes": [
     {
      "id": "alt-queen",
-     "similarity": 80,
-     "verdict": "The maker says it's inspired by this scent. Close in style, at a fraction of the price.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33923,9 +33412,8 @@
    "dupes": [
     {
      "id": "dua-intense-goddess-within-her",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -33984,9 +33472,8 @@
    "dupes": [
     {
      "id": "dua-mimosa-verde",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34049,9 +33536,8 @@
    "dupes": [
     {
      "id": "dossier-woody-cypress",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34115,9 +33601,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-love",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34189,9 +33674,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-love-story",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34267,9 +33751,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-magnolia-alba",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34349,9 +33832,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-narcisse",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34427,9 +33909,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-naturelle",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34503,9 +33984,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-nomade",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34579,9 +34059,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-rose-tangerine",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34648,9 +34127,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-roses-de-chloe",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34721,9 +34199,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-gentleman",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34795,9 +34272,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-gentleman-society",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34873,9 +34349,8 @@
    "dupes": [
     {
      "id": "dua-gentlemans-club-amber",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -34949,9 +34424,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-irresistible",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35019,9 +34493,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-irresistible-rose-velvet",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35093,9 +34566,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-linterdit",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35167,9 +34639,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-linterdit-rouge",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35246,9 +34717,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-pi",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35326,9 +34796,8 @@
    "dupes": [
     {
      "id": "dua-shadowborn-rose-absolute",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35399,9 +34868,8 @@
    "dupes": [
     {
      "id": "dua-gone-swimming-in-jazz-club",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35468,9 +34936,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-autumn-vibes",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35542,9 +35009,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-celestial-whispers",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35611,9 +35077,8 @@
    "dupes": [
     {
      "id": "dua-fleur-street",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35678,9 +35143,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-hypnose",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35747,9 +35211,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-idole",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35818,9 +35281,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-idole-aura",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35885,9 +35347,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-idole-power",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -35956,9 +35417,8 @@
    "dupes": [
     {
      "id": "dua-treasure-femme-night-vanilla",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36029,9 +35489,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-la-vie-est-belle-sparkling-edition",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36103,9 +35562,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-lipstick-on",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36181,9 +35639,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-miracle",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36259,9 +35716,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-never-ending-summer",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36332,9 +35788,8 @@
    "dupes": [
     {
      "id": "dua-date-night",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36405,9 +35860,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-replica-by-the-fireplace",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36477,9 +35931,8 @@
    "dupes": [
     {
      "id": "dua-time-to-sail",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36547,9 +36000,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-when-the-rain-stops",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36622,9 +36074,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-eau-des-merveilles",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36691,9 +36142,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-tutti-twilly",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36761,9 +36211,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-un-jardin-en-mediterranee",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36837,9 +36286,8 @@
    "dupes": [
     {
      "id": "oil-perfumery-un-jardin-sur-le-nil",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36911,9 +36359,8 @@
    "dupes": [
     {
      "id": "dua-a-piece-of-your-heart",
-     "similarity": 78,
-     "verdict": "Sold as an impression of this scent. Same idea, softer projection.",
-     "confidence": "medium"
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
     }
    ]
   },
@@ -36945,6 +36392,545 @@
    "bottle": 4,
    "cap": "gold",
    "dupe": true
+  },
+  {
+   "id": "ariana-cloud",
+   "name": "Cloud",
+   "house": "Ariana Grande",
+   "year": null,
+   "gender": "women",
+   "family": "Gourmand",
+   "top": [
+    "Lavender",
+    "Pear",
+    "Bergamot"
+   ],
+   "heart": [
+    "Coconut",
+    "Praline",
+    "Orchid"
+   ],
+   "base": [
+    "Musk",
+    "Woody Notes"
+   ],
+   "price": 75,
+   "ml": 100,
+   "palette": [
+    "#9CC3E6",
+    "#DDEBF7"
+   ],
+   "bottle": 2,
+   "cap": "glass",
+   "tags": [
+    "celebrity"
+   ],
+   "dupe": true
+  },
+  {
+   "id": "ariana-thank-u-next",
+   "name": "Thank U Next",
+   "house": "Ariana Grande",
+   "year": 2019,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Pear",
+    "Raspberry"
+   ],
+   "heart": [
+    "Coconut",
+    "Rose"
+   ],
+   "base": [
+    "Sugar",
+    "Musk"
+   ],
+   "price": 64,
+   "ml": 100,
+   "palette": [
+    "#F2A7B8",
+    "#FBDDE4"
+   ],
+   "bottle": 5,
+   "cap": "rose",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "ariana-god-is-a-woman",
+   "name": "God Is A Woman",
+   "house": "Ariana Grande",
+   "year": 2021,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Ambrette",
+    "Pear"
+   ],
+   "heart": [
+    "Iris",
+    "Turkish Rose"
+   ],
+   "base": [
+    "Vanilla",
+    "Cedar"
+   ],
+   "price": 65,
+   "ml": 100,
+   "palette": [
+    "#C9A7D8",
+    "#EDE0F3"
+   ],
+   "bottle": 3,
+   "cap": "gold",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "ariana-rem",
+   "name": "R.E.M.",
+   "house": "Ariana Grande",
+   "year": null,
+   "gender": "women",
+   "family": "Gourmand",
+   "top": [
+    "Quince",
+    "Fig",
+    "Caramel",
+    "Marshmallow"
+   ],
+   "heart": [
+    "Lavender"
+   ],
+   "base": [
+    "Tonka Bean",
+    "White Musk",
+    "Sandalwood"
+   ],
+   "price": 70,
+   "ml": 100,
+   "palette": [
+    "#8E9BD6",
+    "#D5DAF2"
+   ],
+   "bottle": 6,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ]
+  },
+  {
+   "id": "billie-eilish-eilish",
+   "name": "Eilish",
+   "house": "Billie Eilish",
+   "year": null,
+   "gender": "women",
+   "family": "Amber Vanilla",
+   "top": [
+    "Mandarin",
+    "Red Berries"
+   ],
+   "heart": [
+    "Vanilla",
+    "Spices",
+    "Cacao"
+   ],
+   "base": [
+    "Musk",
+    "Tonka Bean",
+    "Woody Notes"
+   ],
+   "price": 82,
+   "ml": 100,
+   "palette": [
+    "#B08D57",
+    "#E6D2A8"
+   ],
+   "bottle": 7,
+   "cap": "gold",
+   "tags": [
+    "celebrity"
+   ]
+  },
+  {
+   "id": "sabrina-sweet-tooth",
+   "name": "Sweet Tooth",
+   "house": "Sabrina Carpenter",
+   "year": null,
+   "gender": "women",
+   "family": "Gourmand",
+   "top": [
+    "Bergamot",
+    "Ginger",
+    "Marshmallow"
+   ],
+   "heart": [
+    "Jasmine",
+    "Coconut",
+    "Vanilla"
+   ],
+   "base": [
+    "Cashmere Wood",
+    "Musk"
+   ],
+   "price": 55,
+   "ml": 75,
+   "palette": [
+    "#E8A9BC",
+    "#FBE3EA"
+   ],
+   "bottle": 8,
+   "cap": "rose",
+   "tags": [
+    "celebrity"
+   ]
+  },
+  {
+   "id": "britney-fantasy",
+   "name": "Fantasy",
+   "house": "Britney Spears",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Lychee",
+    "Quince",
+    "Kiwi"
+   ],
+   "heart": [
+    "White Chocolate",
+    "Jasmine",
+    "Orchid"
+   ],
+   "base": [
+    "Musk",
+    "Iris",
+    "Woody Notes"
+   ],
+   "price": 27,
+   "ml": 100,
+   "palette": [
+    "#E0559A",
+    "#F7B9D6"
+   ],
+   "bottle": 2,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "britney-midnight-fantasy",
+   "name": "Midnight Fantasy",
+   "house": "Britney Spears",
+   "year": null,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Black Cherry",
+    "Raspberry",
+    "Plum"
+   ],
+   "heart": [
+    "Orchid",
+    "Freesia",
+    "Iris"
+   ],
+   "base": [
+    "Amber",
+    "Musk",
+    "Vanilla"
+   ],
+   "price": 27,
+   "ml": 100,
+   "palette": [
+    "#2B2F77",
+    "#6C7BD0"
+   ],
+   "bottle": 2,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ],
+   "perfumer": "Caroline Sabas",
+   "priceEst": true
+  },
+  {
+   "id": "paris-hilton-can-can",
+   "name": "Can Can",
+   "house": "Paris Hilton",
+   "year": 2007,
+   "gender": "women",
+   "family": "Floral Fruity",
+   "top": [
+    "Clementine",
+    "Blackcurrant",
+    "Nectarine"
+   ],
+   "heart": [
+    "Orchid",
+    "Orange Blossom"
+   ],
+   "base": [
+    "Musk",
+    "Amber",
+    "Woody Notes"
+   ],
+   "price": 27,
+   "ml": 100,
+   "palette": [
+    "#D64C7F",
+    "#F5B6CC"
+   ],
+   "bottle": 9,
+   "cap": "black",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "sjp-lovely",
+   "name": "Lovely",
+   "house": "Sarah Jessica Parker",
+   "year": 2005,
+   "gender": "women",
+   "family": "Floral",
+   "top": [
+    "Lavender",
+    "Rosewood",
+    "Bergamot",
+    "Mandarin"
+   ],
+   "heart": [
+    "Narcissus",
+    "Orchid",
+    "Patchouli"
+   ],
+   "base": [
+    "Amber",
+    "Musk",
+    "Cedar"
+   ],
+   "price": 29,
+   "ml": 100,
+   "palette": [
+    "#E9C6C9",
+    "#F8E9EA"
+   ],
+   "bottle": 10,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "fenty-eau-de-parfum",
+   "name": "Fenty Eau de Parfum",
+   "house": "Fenty Beauty",
+   "year": null,
+   "gender": "unisex",
+   "family": "Floral",
+   "top": [],
+   "heart": [
+    "Mandarin",
+    "Blueberry",
+    "Magnolia",
+    "Geranium",
+    "Rose",
+    "Patchouli",
+    "Musk"
+   ],
+   "base": [],
+   "price": 140,
+   "ml": 75,
+   "palette": [
+    "#8A5A3C",
+    "#C99B78"
+   ],
+   "bottle": 1,
+   "cap": "glass",
+   "tags": [
+    "celebrity"
+   ],
+   "about": "Rihanna's perfume, launched through her Fenty Beauty brand."
+  },
+  {
+   "id": "rare-beauty-rare",
+   "name": "Rare Eau de Parfum",
+   "house": "Rare Beauty",
+   "year": 2025,
+   "gender": "women",
+   "family": "Gourmand",
+   "top": [
+    "Caramel",
+    "Pistachio",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Vanilla",
+    "Ginger",
+    "Cacao"
+   ],
+   "base": [
+    "Sandalwood"
+   ],
+   "price": 75,
+   "ml": 50,
+   "palette": [
+    "#C58F6B",
+    "#EBCDB6"
+   ],
+   "bottle": 11,
+   "cap": "rose",
+   "tags": [
+    "celebrity"
+   ],
+   "about": "Selena Gomez's first fine fragrance for her Rare Beauty brand.",
+   "dupes": [
+    {
+     "id": "oil-perfumery-rare-eau-de-parfum",
+     "verdict": "The maker names this scent as its inspiration.",
+     "confidence": "maker"
+    }
+   ]
+  },
+  {
+   "id": "oil-perfumery-rare-eau-de-parfum",
+   "name": "Impression of Rare Eau De Parfum",
+   "house": "Oil Perfumery",
+   "year": null,
+   "gender": "women",
+   "family": "Gourmand",
+   "top": [
+    "Caramel",
+    "Pistachio",
+    "Pink Pepper"
+   ],
+   "heart": [
+    "Vanilla",
+    "Ginger",
+    "Cacao"
+   ],
+   "base": [
+    "Sandalwood"
+   ],
+   "price": 79.99,
+   "ml": 60,
+   "palette": [
+    "#C58F6B",
+    "#EBCDB6"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "dupe": true
+  },
+  {
+   "id": "beckham-classic",
+   "name": "Classic",
+   "house": "David Beckham",
+   "year": null,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Galbanum",
+    "Lime"
+   ],
+   "heart": [],
+   "base": [
+    "Cedar",
+    "Amber",
+    "Vetiver"
+   ],
+   "price": 20,
+   "ml": 100,
+   "palette": [
+    "#2F3E46",
+    "#84A98C"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "beckham-classic-blue",
+   "name": "Classic Blue",
+   "house": "David Beckham",
+   "year": null,
+   "gender": "men",
+   "family": "Woody Aromatic",
+   "top": [
+    "Pineapple",
+    "Violet Leaf",
+    "Grapefruit"
+   ],
+   "heart": [
+    "Sage",
+    "Green Apple"
+   ],
+   "base": [
+    "Cashmere Wood",
+    "Moss",
+    "Patchouli"
+   ],
+   "price": 20,
+   "ml": 100,
+   "palette": [
+    "#1D4E89",
+    "#7FB2E5"
+   ],
+   "bottle": 0,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ],
+   "priceEst": true
+  },
+  {
+   "id": "banderas-blue-seduction",
+   "name": "Blue Seduction",
+   "house": "Antonio Banderas",
+   "year": null,
+   "gender": "men",
+   "family": "Aquatic",
+   "top": [
+    "Mint",
+    "Bergamot",
+    "Melon",
+    "Blackcurrant"
+   ],
+   "heart": [
+    "Sea Notes",
+    "Green Apple",
+    "Coffee",
+    "Cardamom",
+    "Nutmeg"
+   ],
+   "base": [
+    "Woody Notes",
+    "Amber"
+   ],
+   "price": 45,
+   "ml": 100,
+   "palette": [
+    "#1B6CA8",
+    "#8FD0F0"
+   ],
+   "bottle": 4,
+   "cap": "silver",
+   "tags": [
+    "celebrity"
+   ]
   }
  ]
 }
